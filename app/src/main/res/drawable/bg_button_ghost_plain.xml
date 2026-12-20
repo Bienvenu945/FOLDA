@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-bleed ghost button for dialogs without vertical inset -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/ripple">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/radius_sm" />
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/radius_sm" />
+                    <gradient
+                        android:angle="270"
+                        android:startColor="@color/border_card_top"
+                        android:endColor="@color/border_card_bottom" />
+                </shape>
+            </item>
+            <item
+                android:top="1dp"
+                android:bottom="1dp"
+                android:left="1dp"
+                android:right="1dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="11dp" />
+                    <gradient
+                        android:angle="270"
+                        android:startColor="@color/surface_glass_top"
+                        android:endColor="@color/surface_glass_bottom" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

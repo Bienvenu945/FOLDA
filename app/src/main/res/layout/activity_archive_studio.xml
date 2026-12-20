@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/archive_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_canvas_ambient"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/archive_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/top_bar_height"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="12dp">
+
+        <ImageButton
+            android:id="@+id/archive_btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_ghost_plain"
+            android:contentDescription="@string/action_back"
+            android:padding="13dp"
+            android:rotation="180"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_arrow" />
+
+        <TextView
+            android:id="@+id/archive_title"
+            style="@style/Text.Folda.Label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="@string/tool_archive_title"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <com.folda.launcher.MaxWidthLinearLayout
+            android:id="@+id/archive_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel_group"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/archive_btn_create"
+                    style="@style/Widget.Folda.DialogButton.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/archive_create" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/archive_btn_inspect"
+                        style="@style/Widget.Folda.DialogButton.Ghost"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/archive_inspect" />
+
+                    <TextView
+                        android:id="@+id/archive_btn_extract"
+                        style="@style/Widget.Folda.DialogButton.Ghost"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:text="@string/archive_extract" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Text.Folda.Micro"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:lineSpacingMultiplier="1.38"
+                    android:text="@string/archive_zip_note" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/archive_status"
+                style="@style/Text.Folda.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/archive_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_panel_group"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:visibility="gone" />
+        </com.folda.launcher.MaxWidthLinearLayout>
+    </ScrollView>
+</LinearLayout>

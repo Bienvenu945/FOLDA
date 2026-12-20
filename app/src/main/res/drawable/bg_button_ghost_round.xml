@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Circular glass icon button with 48dp hit target & 36dp visual circle -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:top="6dp"
+        android:bottom="6dp"
+        android:left="6dp"
+        android:right="6dp">
+        <ripple android:color="@color/ripple">
+            <item android:id="@android:id/mask">
+                <shape android:shape="oval">
+                    <solid android:color="#FFFFFFFF" />
+                </shape>
+            </item>
+            <item>
+                <layer-list>
+                    <item>
+                        <shape android:shape="oval">
+                            <gradient
+                                android:angle="270"
+                                android:startColor="@color/border_card_top"
+                                android:endColor="@color/border_card_bottom" />
+                        </shape>
+                    </item>
+                    <item
+                        android:top="1dp"
+                        android:bottom="1dp"
+                        android:left="1dp"
+                        android:right="1dp">
+                        <shape android:shape="oval">
+                            <gradient
+                                android:angle="270"
+                                android:startColor="@color/surface_glass_top"
+                                android:endColor="@color/surface_glass_bottom" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+        </ripple>
+    </item>
+</layer-list>

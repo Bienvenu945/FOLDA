@@ -1,290 +1,630 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_canvas"
-    android:fillViewport="true"
-    android:overScrollMode="never"
-    android:scrollbars="none">
+    android:background="@drawable/bg_canvas_ambient"
+    android:orientation="vertical">
 
-    <LinearLayout
+    <!-- Main scrollable viewport -->
+    <ScrollView
+        android:id="@+id/home_scroll"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:paddingStart="20dp"
-        android:paddingTop="16dp"
-        android:paddingEnd="20dp"
-        android:paddingBottom="24dp">
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none">
 
-        <!-- Minimalist top bar: FOLDA + Language + Info (About) -->
-        <LinearLayout
+        <com.folda.launcher.MaxWidthLinearLayout
+            android:id="@+id/content_column"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_padding_horizontal"
+            android:paddingTop="@dimen/screen_padding_top"
+            android:paddingEnd="@dimen/screen_padding_horizontal"
+            android:paddingBottom="24dp">
 
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:fontFamily="sans-serif-medium"
-                android:letterSpacing="0.06"
-                android:text="@string/app_name"
-                android:textColor="@color/text_primary"
-                android:textSize="18sp" />
-
+            <!-- Persistent Minimal Header (56dp) -->
             <LinearLayout
-                android:id="@+id/btn_language"
-                android:layout_width="wrap_content"
-                android:layout_height="38dp"
-                android:background="@drawable/bg_button_ghost"
-                android:clickable="true"
-                android:focusable="true"
+                android:id="@+id/section_header"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/top_bar_height"
                 android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:paddingStart="10dp"
-                android:paddingEnd="10dp">
+                android:orientation="horizontal">
 
-                <ImageView
-                    android:layout_width="16dp"
-                    android:layout_height="16dp"
-                    android:importantForAccessibility="no"
-                    android:src="@drawable/ic_globe" />
+                <FrameLayout
+                    android:layout_width="@dimen/header_brand_mark_size"
+                    android:layout_height="@dimen/header_brand_mark_size"
+                    android:background="@drawable/bg_brand_mark">
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_folder_mark" />
+                </FrameLayout>
 
                 <TextView
-                    android:id="@+id/label_lang_code"
-                    android:layout_width="wrap_content"
+                    android:id="@+id/brand_title"
+                    style="@style/Text.Folda.Brand"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="6dp"
-                    android:fontFamily="sans-serif-medium"
-                    android:textColor="@color/text_primary"
-                    android:textSize="12sp" />
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/app_name" />
+
+                <ImageButton
+                    android:id="@+id/btn_about"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_button_ghost_plain"
+                    android:contentDescription="@string/about_label"
+                    android:padding="13dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_info" />
+
+                <ImageButton
+                    android:id="@+id/btn_theme"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_button_ghost_plain"
+                    android:contentDescription="@string/theme_label"
+                    android:padding="13dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_theme_auto" />
+
+                <LinearLayout
+                    android:id="@+id/btn_language"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_button_ghost_plain"
+                    android:clickable="true"
+                    android:contentDescription="@string/lang_dialog_title"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_globe" />
+
+                    <TextView
+                        android:id="@+id/label_lang_code"
+                        style="@style/Text.Folda.MonoBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="5dp" />
+                </LinearLayout>
             </LinearLayout>
 
-            <ImageButton
-                android:id="@+id/btn_about"
-                android:layout_width="38dp"
-                android:layout_height="38dp"
-                android:layout_marginStart="8dp"
-                android:background="@drawable/bg_button_ghost"
-                android:contentDescription="@string/about_label"
-                android:padding="9dp"
-                android:scaleType="fitCenter"
-                android:src="@drawable/ic_info" />
-        </LinearLayout>
-
-        <!-- Hero section -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:fontFamily="sans-serif-medium"
-            android:text="@string/home_tagline"
-            android:textColor="@color/text_muted"
-            android:textSize="12sp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
-            android:fontFamily="sans-serif-medium"
-            android:lineSpacingMultiplier="1.15"
-            android:text="@string/home_title"
-            android:textColor="@color/text_primary"
-            android:textSize="30sp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:lineSpacingMultiplier="1.35"
-            android:text="@string/home_subtitle"
-            android:textColor="@color/text_muted"
-            android:textSize="14sp" />
-
-        <!-- Primary action: Open storage -->
-        <LinearLayout
-            android:id="@+id/card_storage"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:background="@drawable/bg_button_primary"
-            android:clickable="true"
-            android:focusable="true"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:paddingStart="20dp"
-            android:paddingTop="18dp"
-            android:paddingEnd="18dp"
-            android:paddingBottom="18dp">
-
+            <!-- ===========================================================
+                 TAB 1: HOME / ACCUEIL
+                 =========================================================== -->
             <LinearLayout
-                android:layout_width="0dp"
+                android:id="@+id/tab_home"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
+                android:layout_marginTop="12dp"
+                android:clipChildren="false"
+                android:clipToPadding="false"
                 android:orientation="vertical">
 
-                <TextView
-                    android:layout_width="wrap_content"
+                <!-- Hero -->
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:fontFamily="sans-serif-medium"
-                    android:text="@string/hub_open_title"
-                    android:textColor="@color/accent_foreground"
-                    android:textSize="16sp" />
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="7dp"
+                        android:layout_height="7dp"
+                        android:background="@drawable/dot_status" />
+
+                    <TextView
+                        android:id="@+id/hero_tagline"
+                        style="@style/Text.Folda.Micro"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="7dp"
+                        android:letterSpacing="0.06"
+                        android:text="@string/home_tagline"
+                        android:textAllCaps="true" />
+                </LinearLayout>
 
                 <TextView
-                    android:layout_width="wrap_content"
+                    android:id="@+id/hero_title"
+                    style="@style/Text.Folda.Display"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="3dp"
-                    android:alpha="0.72"
-                    android:text="@string/hub_open_sub"
-                    android:textColor="@color/accent_foreground"
-                    android:textSize="12sp" />
+                    android:layout_marginTop="8dp"
+                    android:text="@string/home_title" />
+
+                <TextView
+                    android:id="@+id/hero_subtitle"
+                    style="@style/Text.Folda.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/home_subtitle" />
+
+                <!-- Primary Action Card -->
+                <LinearLayout
+                    android:id="@+id/card_storage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:background="@drawable/bg_button_primary"
+                    android:clickable="true"
+                    android:elevation="@dimen/elevation_cta"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/button_primary_height"
+                    android:orientation="horizontal"
+                    android:paddingStart="18dp"
+                    android:paddingTop="14dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="14dp"
+                    android:stateListAnimator="@animator/animator_press_scale">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/cta_title"
+                            style="@style/Text.Folda.Label"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/hub_open_title"
+                            android:textColor="@color/accent_foreground"
+                            android:textSize="@dimen/text_cta_title" />
+
+                        <TextView
+                            android:id="@+id/cta_subtitle"
+                            style="@style/Text.Folda.Caption"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="@string/hub_open_sub"
+                            android:textColor="@color/accent_foreground_muted" />
+                    </LinearLayout>
+
+                    <FrameLayout
+                        android:layout_width="@dimen/arrow_capsule_size"
+                        android:layout_height="@dimen/arrow_capsule_size"
+                        android:layout_marginStart="12dp"
+                        android:background="@drawable/bg_arrow_capsule">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:layout_gravity="center"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_arrow" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <!-- Secondary SAF Pickers -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/btn_home_open_folder"
+                        style="@style/Widget.Folda.DialogButton.Ghost"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_button_ghost"
+                        android:text="@string/home_open_folder_saf" />
+
+                    <TextView
+                        android:id="@+id/btn_home_open_files"
+                        style="@style/Widget.Folda.DialogButton.Ghost"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_button_ghost"
+                        android:text="@string/home_open_files_saf" />
+                </LinearLayout>
+
+                <!-- Quick Access Shortcuts -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/quick_access_label"
+                        style="@style/Text.Folda.Section"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/hub_quick_access" />
+
+                    <LinearLayout
+                        android:id="@+id/btn_add_shortcut"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_button_ghost_plain"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp">
+
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_plus" />
+
+                        <TextView
+                            android:id="@+id/btn_add_shortcut_label"
+                            style="@style/Text.Folda.Caption"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="@string/shortcut_add"
+                            android:textColor="@color/text_secondary" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/shortcuts_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:orientation="vertical" />
+
+                <TextView
+                    style="@style/Text.Folda.Micro"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/shortcut_hint_manage" />
+
+                <!-- Recent Folders (max 6 shown) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/recents_label"
+                        style="@style/Text.Folda.Section"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/home_recent_folders" />
+
+                    <TextView
+                        android:id="@+id/btn_clear_recents"
+                        style="@style/Text.Folda.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_button_ghost_plain"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:minHeight="48dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:text="@string/recents_clear" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/recents_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_panel_group"
+                    android:orientation="vertical"
+                    android:padding="6dp" />
+
+                <TextView
+                    android:id="@+id/recents_empty"
+                    style="@style/Text.Folda.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:background="@drawable/bg_panel_group"
+                    android:padding="16dp"
+                    android:text="@string/home_recents_empty"
+                    android:visibility="gone" />
+
+                <!-- Recent Tools (shown only if non-empty) -->
+                <LinearLayout
+                    android:id="@+id/recent_tools_section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/Text.Folda.Section"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_recent_tools" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:id="@+id/recent_tools_row"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal" />
+                    </HorizontalScrollView>
+                </LinearLayout>
+
+                <!-- Share Bar & Footer -->
+                <LinearLayout
+                    android:id="@+id/btn_share_folda"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/bg_panel_group"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="52dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_share" />
+
+                    <TextView
+                        style="@style/Text.Folda.Label"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_weight="1"
+                        android:text="@string/home_share_app" />
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:alpha="0.55"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_arrow_muted" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Text.Folda.Micro"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center"
+                    android:text="@string/home_privacy_note" />
+
+                <TextView
+                    android:id="@+id/signature"
+                    style="@style/Text.Folda.Micro"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:fontFeatureSettings="tnum"
+                    android:gravity="center" />
             </LinearLayout>
 
-            <ImageView
-                android:layout_width="22dp"
-                android:layout_height="22dp"
-                android:layout_marginStart="12dp"
-                android:importantForAccessibility="no"
-                android:src="@drawable/ic_arrow" />
-        </LinearLayout>
-
-        <!-- Hairline divider -->
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:layout_marginTop="28dp"
-            android:background="@color/border_subtle" />
-
-        <!-- Quick access header + Add shortcut button -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:fontFamily="sans-serif-medium"
-                android:text="@string/hub_quick_access"
-                android:textColor="@color/text_primary"
-                android:textSize="14sp" />
-
-            <LinearLayout
-                android:id="@+id/btn_add_shortcut"
-                android:layout_width="wrap_content"
-                android:layout_height="34dp"
-                android:background="@drawable/bg_button_ghost"
-                android:clickable="true"
-                android:focusable="true"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:paddingStart="10dp"
-                android:paddingEnd="12dp">
-
-                <ImageView
-                    android:layout_width="14dp"
-                    android:layout_height="14dp"
-                    android:importantForAccessibility="no"
-                    android:src="@drawable/ic_plus" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="6dp"
-                    android:fontFamily="sans-serif-medium"
-                    android:text="@string/shortcut_add"
-                    android:textColor="@color/text_primary"
-                    android:textSize="12sp" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <!-- Dynamic 2-column shortcuts grid -->
-        <LinearLayout
-            android:id="@+id/shortcuts_container"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:orientation="vertical" />
-
-        <TextView
-            android:id="@+id/shortcuts_hint"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/shortcut_hint_manage"
-            android:textColor="@color/text_subtle"
-            android:textSize="11sp" />
-
-        <!-- Recent folders section -->
-        <LinearLayout
-            android:id="@+id/recents_section"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:visibility="gone">
-
-            <View
-                android:layout_width="match_parent"
-                android:layout_height="1dp"
-                android:layout_marginTop="24dp"
-                android:background="@color/border_subtle" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:fontFamily="sans-serif-medium"
-                android:text="@string/home_recent_folders"
-                android:textColor="@color/text_primary"
-                android:textSize="14sp" />
-
-            <LinearLayout
-                android:id="@+id/recents_container"
+            <!-- TAB 2: EXPLORER / FICHIERS -->
+            <include
+                android:id="@+id/tab_files"
+                layout="@layout/view_tab_explorer"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:orientation="vertical" />
-        </LinearLayout>
+                android:visibility="gone" />
 
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:minHeight="32dp" />
+            <!-- TAB 3: TOOLS / OUTILS -->
+            <include
+                android:id="@+id/tab_tools"
+                layout="@layout/view_tab_tools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
 
-        <!-- Quiet footer -->
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:background="@color/border_subtle" />
+            <!-- TAB 4: SETTINGS / PARAMÈTRES -->
+            <include
+                android:id="@+id/tab_settings"
+                layout="@layout/view_tab_settings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+        </com.folda.launcher.MaxWidthLinearLayout>
+    </ScrollView>
+
+    <!-- Persistent Bottom Navigation Bar (4 tabs, 48dp+ targets) -->
+    <LinearLayout
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_nav"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/bottom_nav_height"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="6dp"
+        android:paddingBottom="8dp">
 
         <LinearLayout
-            android:layout_width="match_parent"
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="52dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/nav_home_pill"
+                android:layout_width="56dp"
+                android:layout_height="30dp"
+                android:background="@drawable/bg_nav_pill">
+
+                <ImageView
+                    android:id="@+id/nav_home_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_home" />
+            </FrameLayout>
 
             <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="@string/home_privacy_note"
-                android:textColor="@color/text_subtle"
-                android:textSize="11sp" />
-
-            <TextView
-                android:id="@+id/signature"
+                android:id="@+id/nav_home_label"
+                style="@style/Text.Folda.Micro"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:textColor="@color/text_subtle"
-                android:textSize="11sp" />
+                android:layout_marginTop="3dp"
+                android:maxLines="1"
+                android:text="@string/nav_home" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_files"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="52dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/nav_files_pill"
+                android:layout_width="56dp"
+                android:layout_height="30dp">
+
+                <ImageView
+                    android:id="@+id/nav_files_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_files" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/nav_files_label"
+                style="@style/Text.Folda.Micro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:maxLines="1"
+                android:text="@string/nav_files" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_tools"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="52dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/nav_tools_pill"
+                android:layout_width="56dp"
+                android:layout_height="30dp">
+
+                <ImageView
+                    android:id="@+id/nav_tools_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_tools" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/nav_tools_label"
+                style="@style/Text.Folda.Micro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:maxLines="1"
+                android:text="@string/nav_tools" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_settings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="52dp"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:id="@+id/nav_settings_pill"
+                android:layout_width="56dp"
+                android:layout_height="30dp">
+
+                <ImageView
+                    android:id="@+id/nav_settings_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_settings" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/nav_settings_label"
+                style="@style/Text.Folda.Micro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:maxLines="1"
+                android:text="@string/nav_settings" />
         </LinearLayout>
     </LinearLayout>
-</ScrollView>
+</LinearLayout>

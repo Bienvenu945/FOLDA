@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Elevated icon well inside shortcut cards -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/radius_sm" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/border_card_top"
+                android:endColor="@color/border_card_bottom" />
+        </shape>
+    </item>
+    <item
+        android:top="1dp"
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="11dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/surface_chip_top"
+                android:endColor="@color/surface_chip_bottom" />
+        </shape>
+    </item>
+</layer-list>

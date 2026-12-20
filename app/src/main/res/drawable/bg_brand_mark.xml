@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Compact luminous brand mark tile in the top bar -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="@color/accent_top"
+                android:endColor="@color/accent_bottom" />
+        </shape>
+    </item>
+    <item
+        android:top="1dp"
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="7dp" />
+            <stroke
+                android:width="0.5dp"
+                android:color="@color/cta_rim" />
+        </shape>
+    </item>
+</layer-list>

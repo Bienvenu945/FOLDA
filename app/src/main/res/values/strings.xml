@@ -41,4 +41,251 @@
     <string name="about_author_label" tools:ignore="MissingTranslation">Author: %1$s</string>
     <string name="about_license_label" tools:ignore="MissingTranslation">License: Apache 2.0</string>
     <string name="about_github" tools:ignore="MissingTranslation">View on GitHub</string>
+
+    <string name="theme_label" tools:ignore="MissingTranslation">Appearance</string>
+    <string name="theme_system" tools:ignore="MissingTranslation">System</string>
+    <string name="theme_system_sub" tools:ignore="MissingTranslation">Follow device appearance automatically</string>
+    <string name="theme_dark" tools:ignore="MissingTranslation">Dark</string>
+    <string name="theme_dark_sub" tools:ignore="MissingTranslation">Calm obsidian low-glare surface</string>
+    <string name="theme_light" tools:ignore="MissingTranslation">Light</string>
+    <string name="theme_light_sub" tools:ignore="MissingTranslation">Crisp editorial paper surface</string>
+
+    <string name="search_hint" tools:ignore="MissingTranslation">Search folders or paths…</string>
+    <string name="search_clear" tools:ignore="MissingTranslation">Clear search</string>
+    <string name="search_filters" tools:ignore="MissingTranslation">Filters</string>
+    <string name="search_reset" tools:ignore="MissingTranslation">Reset</string>
+    <string name="search_results_one" tools:ignore="MissingTranslation">1 result</string>
+    <string name="search_results_many" tools:ignore="MissingTranslation">%1$d results</string>
+    <string name="search_empty_title" tools:ignore="MissingTranslation">No matching folders</string>
+    <string name="search_empty_body" tools:ignore="MissingTranslation">Try another keyword, adjust active filters, or save this path as a shortcut.</string>
+    <string name="search_create_cta" tools:ignore="MissingTranslation">Create “%1$s”</string>
+
+    <string name="filter_scope_label" tools:ignore="MissingTranslation">Scope</string>
+    <string name="filter_scope_all" tools:ignore="MissingTranslation">All</string>
+    <string name="filter_scope_system" tools:ignore="MissingTranslation">System</string>
+    <string name="filter_scope_custom" tools:ignore="MissingTranslation">Custom</string>
+    <string name="filter_scope_recents" tools:ignore="MissingTranslation">Recents</string>
+
+    <string name="filter_sort_label" tools:ignore="MissingTranslation">Sort</string>
+    <string name="filter_sort_default" tools:ignore="MissingTranslation">Default</string>
+    <string name="filter_sort_name" tools:ignore="MissingTranslation">A–Z</string>
+    <string name="filter_sort_path" tools:ignore="MissingTranslation">Path</string>
+    <string name="filter_sort_recent" tools:ignore="MissingTranslation">Recent</string>
+
+    <string name="filter_match_label" tools:ignore="MissingTranslation">Match in</string>
+    <string name="filter_match_both" tools:ignore="MissingTranslation">Name &amp; path</string>
+    <string name="filter_match_name" tools:ignore="MissingTranslation">Name only</string>
+    <string name="filter_match_path" tools:ignore="MissingTranslation">Path only</string>
+
+    <string name="recents_clear" tools:ignore="MissingTranslation">Clear</string>
+
+    <!-- Navigation -->
+    <string name="nav_home" tools:ignore="MissingTranslation">Home</string>
+    <string name="nav_files" tools:ignore="MissingTranslation">Files</string>
+    <string name="nav_tools" tools:ignore="MissingTranslation">Tools</string>
+    <string name="nav_settings" tools:ignore="MissingTranslation">Settings</string>
+
+    <!-- Home SAF & Share -->
+    <string name="home_open_folder_saf" tools:ignore="MissingTranslation">Open folder</string>
+    <string name="home_open_files_saf" tools:ignore="MissingTranslation">Open files</string>
+    <string name="home_recent_tools" tools:ignore="MissingTranslation">Recent tools</string>
+    <string name="home_share_app" tools:ignore="MissingTranslation">Share FOLDA</string>
+    <string name="home_share_text" tools:ignore="MissingTranslation">FOLDA — 100% local, offline Android file manager: https://github.com/Bienvenu945/documentsui-shortcut</string>
+    <string name="home_recents_empty" tools:ignore="MissingTranslation">Folders you open will appear here for quick access.</string>
+    <string name="shortcut_restricted_note" tools:ignore="MissingTranslation">System restricted</string>
+    <string name="action_back" tools:ignore="MissingTranslation">Back</string>
+    <string name="action_ok" tools:ignore="MissingTranslation">OK</string>
+    <string name="action_share" tools:ignore="MissingTranslation">Share</string>
+    <string name="action_copy" tools:ignore="MissingTranslation">Copy</string>
+    <string name="action_move" tools:ignore="MissingTranslation">Move</string>
+    <string name="action_open" tools:ignore="MissingTranslation">Open</string>
+    <string name="action_open_with" tools:ignore="MissingTranslation">Open with</string>
+    <string name="action_preview" tools:ignore="MissingTranslation">Preview</string>
+    <string name="action_details" tools:ignore="MissingTranslation">Details</string>
+    <string name="action_zip" tools:ignore="MissingTranslation">Compress ZIP</string>
+    <string name="action_export" tools:ignore="MissingTranslation">Export</string>
+    <string name="action_select_all" tools:ignore="MissingTranslation">Select all</string>
+    <string name="action_deselect_all" tools:ignore="MissingTranslation">Deselect</string>
+    <string name="action_copied" tools:ignore="MissingTranslation">Copied to clipboard</string>
+    <string name="action_done" tools:ignore="MissingTranslation">Done</string>
+    <string name="action_error" tools:ignore="MissingTranslation">Operation failed: %1$s</string>
+    <string name="action_confirm_delete_title" tools:ignore="MissingTranslation">Delete permanently?</string>
+    <string name="action_confirm_delete_body" tools:ignore="MissingTranslation">This will delete %1$d selected item(s) if allowed by the storage provider.</string>
+    <string name="action_cancelled" tools:ignore="MissingTranslation">Cancelled</string>
+    <string name="action_working" tools:ignore="MissingTranslation">Working…</string>
+    <string name="action_pin" tools:ignore="MissingTranslation">Pin to Home</string>
+    <string name="action_pinned" tools:ignore="MissingTranslation">Pinned to Home</string>
+
+    <!-- Explorer -->
+    <string name="explorer_empty_title" tools:ignore="MissingTranslation">Open a folder to browse</string>
+    <string name="explorer_empty_body" tools:ignore="MissingTranslation">FOLDA uses Android’s Storage Access Framework (SAF) — no broad storage permissions required.</string>
+    <string name="explorer_saved_roots" tools:ignore="MissingTranslation">Authorized folders</string>
+    <string name="explorer_folder_empty" tools:ignore="MissingTranslation">This folder is empty</string>
+    <string name="explorer_search_hint" tools:ignore="MissingTranslation">Search or try ext:pdf, type:image, &gt;5mb…</string>
+    <string name="explorer_recent_searches" tools:ignore="MissingTranslation">Recent searches</string>
+    <string name="explorer_cat_all" tools:ignore="MissingTranslation">All</string>
+    <string name="explorer_cat_images" tools:ignore="MissingTranslation">Images</string>
+    <string name="explorer_cat_docs" tools:ignore="MissingTranslation">Documents</string>
+    <string name="explorer_cat_media" tools:ignore="MissingTranslation">Media</string>
+    <string name="explorer_cat_code" tools:ignore="MissingTranslation">Code</string>
+    <string name="explorer_cat_archives" tools:ignore="MissingTranslation">Archives</string>
+    <string name="explorer_cat_other" tools:ignore="MissingTranslation">Other</string>
+    <string name="explorer_size_all" tools:ignore="MissingTranslation">Any size</string>
+    <string name="explorer_size_small" tools:ignore="MissingTranslation">&lt; 1 MB</string>
+    <string name="explorer_size_medium" tools:ignore="MissingTranslation">1–10 MB</string>
+    <string name="explorer_size_large" tools:ignore="MissingTranslation">10–100 MB</string>
+    <string name="explorer_size_xlarge" tools:ignore="MissingTranslation">&gt; 100 MB</string>
+    <string name="explorer_date_all" tools:ignore="MissingTranslation">Any date</string>
+    <string name="explorer_date_today" tools:ignore="MissingTranslation">Today</string>
+    <string name="explorer_date_week" tools:ignore="MissingTranslation">7 days</string>
+    <string name="explorer_date_month" tools:ignore="MissingTranslation">30 days</string>
+    <string name="explorer_date_year" tools:ignore="MissingTranslation">This year</string>
+    <string name="explorer_scope_current" tools:ignore="MissingTranslation">Current folder</string>
+    <string name="explorer_scope_recursive" tools:ignore="MissingTranslation">Include subfolders</string>
+    <string name="explorer_ext_label" tools:ignore="MissingTranslation">Extensions</string>
+    <string name="explorer_sort_title" tools:ignore="MissingTranslation">Sort by</string>
+    <string name="explorer_sort_size" tools:ignore="MissingTranslation">Size</string>
+    <string name="explorer_sort_date" tools:ignore="MissingTranslation">Date</string>
+    <string name="explorer_sort_type" tools:ignore="MissingTranslation">Type</string>
+    <string name="explorer_sort_asc" tools:ignore="MissingTranslation">Ascending</string>
+    <string name="explorer_sort_desc" tools:ignore="MissingTranslation">Descending</string>
+    <string name="explorer_selected_count" tools:ignore="MissingTranslation">%1$d selected</string>
+    <string name="explorer_new_folder" tools:ignore="MissingTranslation">New folder</string>
+    <string name="explorer_folder_name_hint" tools:ignore="MissingTranslation">Folder name</string>
+    <string name="explorer_zip_created" tools:ignore="MissingTranslation">ZIP created (%1$d file(s))</string>
+    <string name="explorer_copied_count" tools:ignore="MissingTranslation">Copied %1$d item(s)</string>
+    <string name="explorer_moved_count" tools:ignore="MissingTranslation">Moved %1$d item(s)</string>
+    <string name="explorer_deleted_count" tools:ignore="MissingTranslation">Deleted %1$d item(s)</string>
+    <string name="explorer_view_list" tools:ignore="MissingTranslation">List view</string>
+    <string name="explorer_view_grid" tools:ignore="MissingTranslation">Grid view</string>
+    <string name="explorer_restricted_note" tools:ignore="MissingTranslation">Android restricts direct access to Android/data and Android/obb. Opening the system Files app instead.</string>
+    <string name="explorer_saf_note" tools:ignore="MissingTranslation">SAF URI (no raw filesystem path exposed by provider)</string>
+
+    <!-- Preview Sheet -->
+    <string name="preview_unsupported" tools:ignore="MissingTranslation">Inline preview is not available for this format. You can open it with another app or share it.</string>
+    <string name="preview_too_large_text" tools:ignore="MissingTranslation">File exceeds 1 MB preview limit. Use Open with to read it.</string>
+    <string name="preview_edit" tools:ignore="MissingTranslation">Edit text</string>
+    <string name="preview_copy_name" tools:ignore="MissingTranslation">Copy name</string>
+    <string name="preview_copy_uri" tools:ignore="MissingTranslation">Copy URI</string>
+    <string name="preview_mime" tools:ignore="MissingTranslation">MIME type</string>
+    <string name="preview_modified" tools:ignore="MissingTranslation">Modified</string>
+    <string name="preview_size" tools:ignore="MissingTranslation">Size</string>
+    <string name="preview_location" tools:ignore="MissingTranslation">Source URI</string>
+
+    <!-- Tools -->
+    <string name="tools_title" tools:ignore="MissingTranslation">Local Toolbox</string>
+    <string name="tools_subtitle" tools:ignore="MissingTranslation">Offline utilities built on native Android APIs.</string>
+    <string name="tool_storage_title" tools:ignore="MissingTranslation">Storage Intelligence</string>
+    <string name="tool_storage_sub" tools:ignore="MissingTranslation">Accessible space, categories, large files &amp; SHA-256 duplicates</string>
+    <string name="tool_archive_title" tools:ignore="MissingTranslation">Archive Studio</string>
+    <string name="tool_archive_sub" tools:ignore="MissingTranslation">Create ZIP · Inspect &amp; extract ZIP, 7z, RAR4 &amp; TAR</string>
+    <string name="tool_pdf_title" tools:ignore="MissingTranslation">PDF Studio</string>
+    <string name="tool_pdf_sub" tools:ignore="MissingTranslation">Read, reorder, merge PDFs &amp; convert images to PDF</string>
+    <string name="tool_editor_title" tools:ignore="MissingTranslation">Text &amp; Code Studio</string>
+    <string name="tool_editor_sub" tools:ignore="MissingTranslation">Edit TXT, MD, JSON, XML, CSV &amp; code up to 1 MB</string>
+    <string name="tool_hash_title" tools:ignore="MissingTranslation">Hash &amp; Checksum</string>
+    <string name="tool_hash_sub" tools:ignore="MissingTranslation">Streamed MD5, SHA-1 &amp; SHA-256 calculation</string>
+    <string name="tool_converter_title" tools:ignore="MissingTranslation">Unit Converter</string>
+    <string name="tool_converter_sub" tools:ignore="MissingTranslation">Convert B, KB, MB, GB &amp; binary IEC units</string>
+    <string name="tool_manifest_title" tools:ignore="MissingTranslation">Export Folder List</string>
+    <string name="tool_manifest_sub" tools:ignore="MissingTranslation">Generate CSV manifest from a SAF folder</string>
+    <string name="tool_device_title" tools:ignore="MissingTranslation">Device Intelligence</string>
+    <string name="tool_device_sub" tools:ignore="MissingTranslation">Android version, StatFs space &amp; active SAF grants</string>
+    <string name="tool_vault_title" tools:ignore="MissingTranslation">Encrypted Vault</string>
+    <string name="tool_vault_sub" tools:ignore="MissingTranslation">Private local AES-256-GCM encrypted file storage</string>
+    <string name="tool_qr_title" tools:ignore="MissingTranslation">QR Scanner</string>
+    <string name="tool_qr_sub" tools:ignore="MissingTranslation">Scan QR &amp; barcodes via camera or image (ZXing)</string>
+    <string name="tool_wifi_title" tools:ignore="MissingTranslation">Wi-Fi Transfer</string>
+    <string name="tool_wifi_sub" tools:ignore="MissingTranslation">Temporary local LAN sharing via QR link</string>
+    <string name="tools_roadmap_title" tools:ignore="MissingTranslation">Technical scope note</string>
+    <string name="tools_roadmap_body" tools:ignore="MissingTranslation">All local studios are active using native APIs, Apache Commons Compress/XZ (7z/TAR), Junrar (RAR4), PDFBox-Android (vector PDF), and ZXing (QR). Password-protected archives and proprietary RAR5 compression are not supported.</string>
+
+    <!-- Studio Labels -->
+    <string name="storage_accessible_title" tools:ignore="MissingTranslation">Accessible primary storage</string>
+    <string name="storage_used_of" tools:ignore="MissingTranslation">%1$s used of %2$s (%3$s free)</string>
+    <string name="storage_pick_folder" tools:ignore="MissingTranslation">Analyze folder (SAF)</string>
+    <string name="storage_detect_dups" tools:ignore="MissingTranslation">Detect SHA-256 duplicates</string>
+    <string name="storage_categories" tools:ignore="MissingTranslation">Breakdown by category</string>
+    <string name="storage_largest" tools:ignore="MissingTranslation">Largest files</string>
+    <string name="storage_duplicates" tools:ignore="MissingTranslation">Duplicate groups</string>
+    <string name="storage_no_duplicates" tools:ignore="MissingTranslation">No exact duplicates found in this folder.</string>
+    <string name="storage_export_report" tools:ignore="MissingTranslation">Export report (TXT)</string>
+    <string name="storage_scope_note" tools:ignore="MissingTranslation">Analysis covers only the folder granted via SAF (max 1,500 items). Files are never deleted automatically.</string>
+
+    <string name="archive_create" tools:ignore="MissingTranslation">Create ZIP</string>
+    <string name="archive_inspect" tools:ignore="MissingTranslation">Inspect archive</string>
+    <string name="archive_extract" tools:ignore="MissingTranslation">Extract archive</string>
+    <string name="archive_entries_count" tools:ignore="MissingTranslation">%1$d entries</string>
+    <string name="archive_extracted_count" tools:ignore="MissingTranslation">Extracted %1$d file(s)</string>
+    <string name="archive_zip_note" tools:ignore="MissingTranslation">Supports creating ZIP, plus inspecting and extracting ZIP, 7z, RAR4, TAR, and TAR.GZ (Zip-Slip protected). Encrypted archives and RAR5 are not supported.</string>
+
+    <string name="pdf_open" tools:ignore="MissingTranslation">Open PDF</string>
+    <string name="pdf_from_images" tools:ignore="MissingTranslation">Images → PDF</string>
+    <string name="pdf_merge" tools:ignore="MissingTranslation">Merge PDFs</string>
+    <string name="pdf_merge_min" tools:ignore="MissingTranslation">Select at least 2 PDF files</string>
+    <string name="pdf_save_order" tools:ignore="MissingTranslation">Save PDF</string>
+    <string name="pdf_move_left" tools:ignore="MissingTranslation">← Move</string>
+    <string name="pdf_move_right" tools:ignore="MissingTranslation">Move →</string>
+    <string name="pdf_remove_page" tools:ignore="MissingTranslation">Remove</string>
+    <string name="pdf_cannot_empty" tools:ignore="MissingTranslation">A PDF must keep at least 1 page</string>
+    <string name="pdf_page_counter" tools:ignore="MissingTranslation">Page %1$d / %2$d</string>
+    <string name="pdf_prev" tools:ignore="MissingTranslation">Prev</string>
+    <string name="pdf_next" tools:ignore="MissingTranslation">Next</string>
+    <string name="pdf_created" tools:ignore="MissingTranslation">PDF created (%1$d page(s))</string>
+    <string name="pdf_error" tools:ignore="MissingTranslation">Could not render this PDF (it may be encrypted or corrupted).</string>
+
+    <!-- Vault -->
+    <string name="vault_create_title" tools:ignore="MissingTranslation">Create encrypted vault</string>
+    <string name="vault_unlock_title" tools:ignore="MissingTranslation">Unlock vault</string>
+    <string name="vault_note" tools:ignore="MissingTranslation">Files are encrypted locally using AES-256-GCM with PBKDF2 key derivation. Forgotten passphrases cannot be recovered.</string>
+    <string name="vault_passphrase_hint" tools:ignore="MissingTranslation">Passphrase (min. 4 chars)</string>
+    <string name="vault_passphrase_short" tools:ignore="MissingTranslation">Enter at least 4 characters</string>
+    <string name="vault_wrong_passphrase" tools:ignore="MissingTranslation">Incorrect passphrase</string>
+    <string name="vault_create" tools:ignore="MissingTranslation">Create vault</string>
+    <string name="vault_unlock" tools:ignore="MissingTranslation">Unlock</string>
+    <string name="vault_lock" tools:ignore="MissingTranslation">Lock</string>
+    <string name="vault_import" tools:ignore="MissingTranslation">Import &amp; encrypt file</string>
+    <string name="vault_export" tools:ignore="MissingTranslation">Export</string>
+    <string name="vault_empty" tools:ignore="MissingTranslation">No encrypted files stored yet.</string>
+
+    <!-- QR Scanner -->
+    <string name="qr_scan_image" tools:ignore="MissingTranslation">Image</string>
+    <string name="qr_camera_needed" tools:ignore="MissingTranslation">Camera permission is needed for live scanning, or pick an image above.</string>
+    <string name="qr_camera_denied" tools:ignore="MissingTranslation">Camera access denied. You can still decode QR codes from images.</string>
+    <string name="qr_grant_camera" tools:ignore="MissingTranslation">Allow camera</string>
+    <string name="qr_result_label" tools:ignore="MissingTranslation">Decoded result</string>
+    <string name="qr_not_found" tools:ignore="MissingTranslation">No QR or barcode found in this image</string>
+
+    <!-- Wi-Fi Transfer -->
+    <string name="wifi_note" tools:ignore="MissingTranslation">Shares selected files temporarily over your local Wi-Fi network only. Other devices open the link or scan the QR code in a browser.</string>
+    <string name="wifi_pick_and_start" tools:ignore="MissingTranslation">Select files &amp; start server</string>
+    <string name="wifi_stop" tools:ignore="MissingTranslation">Stop sharing</string>
+    <string name="wifi_stats" tools:ignore="MissingTranslation">%1$d file(s) · %2$d download(s)</string>
+
+    <string name="editor_open_file" tools:ignore="MissingTranslation">Open file</string>
+    <string name="editor_save" tools:ignore="MissingTranslation">Save</string>
+    <string name="editor_save_as" tools:ignore="MissingTranslation">Save as</string>
+    <string name="editor_saved" tools:ignore="MissingTranslation">File saved</string>
+    <string name="editor_find_hint" tools:ignore="MissingTranslation">Find…</string>
+    <string name="editor_replace_hint" tools:ignore="MissingTranslation">Replace with…</string>
+    <string name="editor_replace_all" tools:ignore="MissingTranslation">Replace all</string>
+    <string name="editor_validate" tools:ignore="MissingTranslation">Validate</string>
+    <string name="editor_valid_ok" tools:ignore="MissingTranslation">Syntax looks valid</string>
+    <string name="editor_unsaved_title" tools:ignore="MissingTranslation">Unsaved changes</string>
+    <string name="editor_unsaved_body" tools:ignore="MissingTranslation">Leave without saving your changes?</string>
+    <string name="editor_discard" tools:ignore="MissingTranslation">Discard</string>
+    <string name="editor_too_large" tools:ignore="MissingTranslation">Files larger than 1 MB cannot be edited safely in memory.</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance" tools:ignore="MissingTranslation">Appearance</string>
+    <string name="settings_explorer" tools:ignore="MissingTranslation">Explorer defaults</string>
+    <string name="settings_default_view" tools:ignore="MissingTranslation">Default layout</string>
+    <string name="settings_default_sort" tools:ignore="MissingTranslation">Default sort</string>
+    <string name="settings_history" tools:ignore="MissingTranslation">Local data &amp; history</string>
+    <string name="settings_clear_recents" tools:ignore="MissingTranslation">Clear recent folders</string>
+    <string name="settings_clear_searches" tools:ignore="MissingTranslation">Clear recent searches</string>
+    <string name="settings_saf_grants" tools:ignore="MissingTranslation">Authorized SAF folders (%1$d)</string>
+    <string name="settings_revoke_all" tools:ignore="MissingTranslation">Revoke all</string>
+    <string name="settings_privacy_title" tools:ignore="MissingTranslation">Privacy &amp; permissions</string>
+    <string name="settings_privacy_body" tools:ignore="MissingTranslation">No ads · No analytics · No accounts · No cloud sync. CAMERA is used only for QR scanning. INTERNET is used only by the local Wi-Fi transfer server while active.</string>
 </resources>

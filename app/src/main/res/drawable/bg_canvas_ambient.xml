@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layered ambient obsidian backdrop mimicking CSS multiple radial-gradients -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base vertical depth gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="@color/bg_canvas_top"
+                android:centerColor="@color/bg_canvas"
+                android:endColor="@color/bg_canvas_bottom"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Soft top-center cool-slate spotlight -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.5"
+                android:centerY="-0.08"
+                android:gradientRadius="520dp"
+                android:startColor="@color/bg_canvas_glow_primary"
+                android:endColor="@color/bg_canvas_glow_transparent"
+                android:type="radial" />
+        </shape>
+    </item>
+
+    <!-- Subtle top-right atmospheric halo for depth behind hero -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.92"
+                android:centerY="0.18"
+                android:gradientRadius="360dp"
+                android:startColor="@color/bg_canvas_glow_secondary"
+                android:endColor="@color/bg_canvas_glow_transparent"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

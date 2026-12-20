@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Elevated frosted-obsidian modal dialog surface with specular top rim -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/radius_lg" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/border_hairline_top"
+                android:centerColor="@color/border_dialog_edge"
+                android:endColor="@color/border_card_bottom" />
+        </shape>
+    </item>
+    <item
+        android:top="1dp"
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="19dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="@color/surface_dialog_top"
+                android:endColor="@color/surface_dialog_bottom" />
+        </shape>
+    </item>
+</layer-list>

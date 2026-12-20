@@ -1,15 +1,106 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Sober ultra-minimalist FOLDA dark charcoal palette -->
-    <color name="bg_canvas">#0F1115</color>
-    <color name="surface">#16191F</color>
-    <color name="surface_hover">#1D2129</color>
-    <color name="border_subtle">#262B36</color>
-    <color name="text_primary">#F3F4F6</color>
-    <color name="text_muted">#9CA3AF</color>
-    <color name="text_subtle">#6B7280</color>
-    <color name="accent">#E5E7EB</color>
-    <color name="accent_foreground">#0F1115</color>
-    <color name="ripple">#26FFFFFF</color>
+    <!-- ================================================================
+         FOLDA v2.0.0 DESIGN SYSTEM — LIGHT EDITORIAL PALETTE
+         ================================================================ -->
+
+    <!-- Fixed Launcher Icon Brand Colors (invariant across themes) -->
+    <color name="launcher_bg">#0F1115</color>
+    <color name="launcher_back">#232833</color>
+    <color name="launcher_accent">#E5E7EB</color>
+
+    <!-- Canvas -->
+    <color name="bg_canvas">#F6F7F9</color>
+    <color name="bg_canvas_top">#FAFBFD</color>
+    <color name="bg_canvas_bottom">#EFF1F5</color>
+    <color name="bg_canvas_glow_primary">#1294A3B8</color>
+    <color name="bg_canvas_glow_secondary">#0C64748B</color>
+    <color name="bg_canvas_glow_transparent">#00F6F7F9</color>
+
+    <!-- Surfaces -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_hover">#F1F3F7</color>
+    <color name="surface_pressed">#E8EBF1</color>
+    <color name="surface_card_top">#FFFFFF</color>
+    <color name="surface_card_bottom">#FCFDFF</color>
+    <color name="surface_panel">#FFFFFF</color>
+    <color name="surface_nav_bar">#F2FFFFFF</color>
+    <color name="surface_glass_top">#FFFFFF</color>
+    <color name="surface_glass_bottom">#F3F5F8</color>
+    <color name="surface_glass_pill">#ECEFF4</color>
+    <color name="surface_chip_top">#F3F5F9</color>
+    <color name="surface_chip_bottom">#ECEFF4</color>
+    <color name="surface_chip_subtle">#EEF1F5</color>
+    <color name="surface_input">#FFFFFF</color>
+    <color name="surface_dialog_top">#FFFFFF</color>
+    <color name="surface_dialog_bottom">#F7F9FC</color>
+    <color name="surface_scrim">#660F1115</color>
     <color name="icon_back">#232833</color>
+
+    <!-- Active Filter / Tab Indicator -->
+    <color name="chip_active_bg">#111418</color>
+    <color name="chip_active_text">#F9FAFB</color>
+    <color name="chip_active_border">#111418</color>
+    <color name="nav_active_bg">#14111418</color>
+    <color name="nav_active_fg">#111418</color>
+    <color name="nav_inactive_fg">#6B7280</color>
+
+    <!-- Borders -->
+    <color name="border_subtle">#140F1115</color>
+    <color name="border_strong">#290F1115</color>
+    <color name="border_hairline_soft">#DCE1E9</color>
+    <color name="border_hairline_top">#E4E8EF</color>
+    <color name="border_card_top">#E1E5ED</color>
+    <color name="border_card_bottom">#D8DDE6</color>
+    <color name="border_dialog_edge">#DCE1EA</color>
+    <color name="border_focus">#111418</color>
+    <color name="border_glass_pill">#DCE1E9</color>
+    <color name="divider_center">#DFE4EC</color>
+    <color name="divider_edge">#00DFE4EC</color>
+
+    <!-- Typography Hierarchy -->
+    <color name="text_primary">#0F1115</color>
+    <color name="text_secondary">#374151</color>
+    <color name="text_muted">#5B6474</color>
+    <color name="text_subtle">#6B7280</color>
+
+    <!-- Primary CTA -->
+    <color name="accent">#111418</color>
+    <color name="accent_top">#1C2029</color>
+    <color name="accent_bottom">#0F1115</color>
+    <color name="accent_pressed_top">#262B36</color>
+    <color name="accent_pressed_bottom">#16191F</color>
+    <color name="accent_foreground">#F3F4F6</color>
+    <color name="accent_foreground_muted">#C0F3F4F6</color>
+    <color name="accent_capsule_bg">#22FFFFFF</color>
+    <color name="accent_shadow">#240F172A</color>
+    <color name="cta_rim">#14FFFFFF</color>
+
+    <!-- Search Highlight -->
+    <color name="highlight_bg">#24111418</color>
+    <color name="highlight_text">#0F1115</color>
+
+    <!-- Category / Chart Accents -->
+    <color name="cat_images">#2563EB</color>
+    <color name="cat_documents">#7C3AED</color>
+    <color name="cat_media">#059669</color>
+    <color name="cat_code">#D97706</color>
+    <color name="cat_archives">#EA580C</color>
+    <color name="cat_other">#6B7280</color>
+
+    <!-- Status & Semantic Accents -->
+    <color name="status_dot">#10B981</color>
+    <color name="status_dot_halo">#2810B981</color>
+    <color name="warning_text">#B45309</color>
+    <color name="warning_surface">#18F59E0B</color>
+    <color name="danger_text">#DC2626</color>
+    <color name="danger_surface">#12EF4444</color>
+    <color name="danger_border">#33EF4444</color>
+    <color name="danger_ripple">#1FEF4444</color>
+
+    <!-- Interaction & Elevation Shadows -->
+    <color name="ripple">#140F1115</color>
+    <color name="ripple_dark">#24FFFFFF</color>
+    <color name="shadow_ambient">#160F172A</color>
+    <color name="shadow_spot">#200F172A</color>
 </resources>

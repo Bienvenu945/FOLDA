@@ -10,20 +10,187 @@
         <item name="android:colorAccent">@color/accent</item>
     </style>
 
-    <!-- Main minimalist Home screen -->
-    <style name="Theme.FoldaHome" parent="@android:style/Theme.Material.NoActionBar">
+    <!-- Main minimalist Home screen (Light Editorial base) -->
+    <style name="Theme.FoldaHome" parent="@android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/bg_canvas</item>
-        <item name="android:statusBarColor">@color/bg_canvas</item>
-        <item name="android:navigationBarColor">@color/bg_canvas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
         <item name="android:colorAccent">@color/accent</item>
         <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+        <item name="android:fontFamily">@font/manrope</item>
     </style>
 
-    <style name="Theme.FoldaDialog" parent="@android:style/Theme.Material.Dialog.Alert">
-        <item name="android:colorBackground">@color/surface</item>
+    <!-- Custom floating modal Dialog theme (Light Editorial base) -->
+    <style name="Theme.FoldaDialog" parent="@android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.44</item>
+        <item name="android:windowAnimationStyle">@style/Animation.FoldaDialog</item>
         <item name="android:colorAccent">@color/accent</item>
         <item name="android:textColorPrimary">@color/text_primary</item>
         <item name="android:textColorSecondary">@color/text_muted</item>
+        <item name="android:fontFamily">@font/manrope</item>
+    </style>
+
+    <!-- Bottom Sheet theme (Light Editorial base) -->
+    <style name="Theme.FoldaBottomSheet" parent="@android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.46</item>
+        <item name="android:windowAnimationStyle">@style/Animation.FoldaSheet</item>
+        <item name="android:fontFamily">@font/manrope</item>
+    </style>
+
+    <style name="Animation.FoldaDialog" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+
+    <style name="Animation.FoldaSheet" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/sheet_enter</item>
+        <item name="android:windowExitAnimation">@anim/sheet_exit</item>
+    </style>
+
+    <!-- ================================================================
+         TYPOGRAPHY TOKENS (Spec §2.2)
+         Manrope for ALL UI · Tabular figures for numbers · System monospace
+         strictly for code/text previews & editor.
+         ================================================================ -->
+    <style name="Text.Folda" parent="">
+        <item name="android:fontFamily">@font/manrope</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Text.Folda.Brand" parent="Text.Folda">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_brand</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+
+    <style name="Text.Folda.Display" parent="Text.Folda">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_display</item>
+        <item name="android:letterSpacing">-0.025</item>
+        <item name="android:lineSpacingMultiplier">1.12</item>
+    </style>
+
+    <style name="Text.Folda.DialogTitle" parent="Text.Folda">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:letterSpacing">-0.015</item>
+    </style>
+
+    <style name="Text.Folda.Section" parent="Text.Folda">
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">@dimen/text_micro</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Text.Folda.Body" parent="Text.Folda">
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:lineSpacingMultiplier">1.45</item>
+    </style>
+
+    <style name="Text.Folda.Label" parent="Text.Folda">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:letterSpacing">-0.005</item>
+    </style>
+
+    <style name="Text.Folda.Caption" parent="Text.Folda">
+        <item name="android:textColor">@color/text_subtle</item>
+        <item name="android:textSize">@dimen/text_caption</item>
+    </style>
+
+    <style name="Text.Folda.Micro" parent="Text.Folda">
+        <item name="android:textColor">@color/text_subtle</item>
+        <item name="android:textSize">@dimen/text_micro</item>
+    </style>
+
+    <!-- Tabular sans-serif for sizes, counts, dates & metadata (Spec §2.2) -->
+    <style name="Text.Folda.Mono" parent="Text.Folda">
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:textColor">@color/text_subtle</item>
+        <item name="android:textSize">@dimen/text_micro</item>
+    </style>
+
+    <style name="Text.Folda.MonoBadge" parent="Text.Folda.Mono">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_micro</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- System monospace STRICTLY for code/text previews & editor (Spec §2.2) -->
+    <style name="Text.Folda.Code" parent="">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:lineSpacingMultiplier">1.48</item>
+    </style>
+
+    <!-- ================================================================
+         REUSABLE INPUT, CHIP & BUTTON STYLES
+         ================================================================ -->
+    <style name="Widget.Folda.Input" parent="">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:fontFamily">@font/manrope</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_subtle</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:singleLine">true</item>
+    </style>
+
+    <style name="Widget.Folda.FilterChip" parent="Text.Folda.Caption">
+        <item name="android:background">@drawable/bg_chip_inactive</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:stateListAnimator">@animator/animator_press_scale</item>
+    </style>
+
+    <style name="Widget.Folda.DialogButton.Primary" parent="Text.Folda.Label">
+        <item name="android:background">@drawable/bg_button_primary_small</item>
+        <item name="android:textColor">@color/accent_foreground</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">@dimen/dialog_button_height</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:stateListAnimator">@animator/animator_press_scale</item>
+    </style>
+
+    <style name="Widget.Folda.DialogButton.Ghost" parent="Text.Folda.Label">
+        <item name="android:background">@drawable/bg_button_ghost_plain</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">@dimen/dialog_button_height</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:stateListAnimator">@animator/animator_press_scale</item>
     </style>
 </resources>

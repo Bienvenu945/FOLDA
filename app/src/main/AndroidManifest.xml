@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
     <queries>
         <package android:name="com.google.android.documentsui" />
         <package android:name="com.android.documentsui" />
@@ -25,7 +34,8 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_app_icon"
         android:supportsRtl="true"
-        android:theme="@style/Theme.FoldaRouter">
+        android:theme="@style/Theme.FoldaRouter"
+        android:usesCleartextTraffic="true">
 
         <activity
             android:name="com.folda.launcher.HomeActivity"
@@ -48,6 +58,43 @@
             android:excludeFromRecents="true"
             android:exported="true"
             android:theme="@style/Theme.FoldaRouter" />
+
+        <activity
+            android:name="com.folda.launcher.TextEditorActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FoldaHome"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.folda.launcher.PdfViewerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FoldaHome" />
+
+        <activity
+            android:name="com.folda.launcher.StorageAnalysisActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FoldaHome" />
+
+        <activity
+            android:name="com.folda.launcher.ArchiveStudioActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FoldaHome" />
+
+        <activity
+            android:name="com.folda.launcher.VaultActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FoldaHome"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="com.folda.launcher.QrScannerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FoldaHome" />
+
+        <activity
+            android:name="com.folda.launcher.WifiTransferActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FoldaHome" />
 
         <service
             android:name="com.folda.launcher.FilesTileService"

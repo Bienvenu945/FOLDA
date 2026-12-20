@@ -1,10 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Luminous platinum primary CTA with inner highlight rim & soft ripple -->
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
-    android:color="@color/ripple">
-    <item>
+    android:color="@color/ripple_dark">
+    <item android:id="@android:id/mask">
         <shape android:shape="rectangle">
-            <corners android:radius="14dp" />
-            <solid android:color="@color/accent" />
+            <corners android:radius="@dimen/radius_md" />
+            <solid android:color="#FFFFFFFF" />
         </shape>
+    </item>
+    <item>
+        <selector>
+            <item android:state_pressed="true">
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/radius_md" />
+                    <gradient
+                        android:angle="270"
+                        android:startColor="@color/accent_pressed_top"
+                        android:endColor="@color/accent_pressed_bottom"
+                        android:type="linear" />
+                </shape>
+            </item>
+            <item>
+                <layer-list>
+                    <!-- Soft luminous outer sheen -->
+                    <item>
+                        <shape android:shape="rectangle">
+                            <corners android:radius="@dimen/radius_md" />
+                            <gradient
+                                android:angle="270"
+                                android:startColor="@color/accent_top"
+                                android:endColor="@color/accent_bottom"
+                                android:type="linear" />
+                        </shape>
+                    </item>
+                    <!-- Subtle bottom grounding bevel -->
+                    <item
+                        android:top="1dp"
+                        android:bottom="0dp">
+                        <shape android:shape="rectangle">
+                            <corners android:radius="@dimen/radius_md" />
+                            <stroke
+                                android:width="1dp"
+                                android:color="@color/cta_rim" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+        </selector>
     </item>
 </ripple>

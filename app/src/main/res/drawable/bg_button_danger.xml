@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Restrained destructive row/button for Delete action -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/danger_ripple">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/radius_sm" />
+            <solid android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/radius_sm" />
+            <solid android:color="@color/danger_surface" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/danger_border" />
+        </shape>
+    </item>
+</ripple>

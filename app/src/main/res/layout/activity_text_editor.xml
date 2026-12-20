@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/editor_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_canvas_ambient"
+    android:orientation="vertical">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:id="@+id/editor_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/top_bar_height"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="8dp">
+
+        <ImageButton
+            android:id="@+id/editor_btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_ghost_plain"
+            android:contentDescription="@string/action_back"
+            android:padding="13dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_arrow"
+            android:rotation="180" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/editor_title"
+                style="@style/Text.Folda.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="middle"
+                android:maxLines="1"
+                android:text="@string/tool_editor_title"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/editor_meta"
+                style="@style/Text.Folda.Mono"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/editor_btn_open"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_ghost_plain"
+            android:contentDescription="@string/editor_open_file"
+            android:padding="13dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_glyph_folder" />
+
+        <ImageButton
+            android:id="@+id/editor_btn_save"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_ghost_plain"
+            android:contentDescription="@string/editor_save"
+            android:padding="13dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_save" />
+    </LinearLayout>
+
+    <!-- Action strip -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/editor_act_save_as"
+                style="@style/Widget.Folda.FilterChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/editor_save_as" />
+
+            <TextView
+                android:id="@+id/editor_act_find"
+                style="@style/Widget.Folda.FilterChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/editor_find_hint" />
+
+            <TextView
+                android:id="@+id/editor_act_validate"
+                style="@style/Widget.Folda.FilterChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/editor_validate" />
+
+            <TextView
+                android:id="@+id/editor_act_copy"
+                style="@style/Widget.Folda.FilterChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/action_copy" />
+
+            <TextView
+                android:id="@+id/editor_act_share"
+                style="@style/Widget.Folda.FilterChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="@string/action_share" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Collapsible Find & Replace bar -->
+    <LinearLayout
+        android:id="@+id/editor_find_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_panel_group"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <EditText
+            android:id="@+id/editor_find_input"
+            style="@style/Widget.Folda.Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/editor_find_hint" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/editor_replace_input"
+                style="@style/Widget.Folda.Input"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="@string/editor_replace_hint" />
+
+            <TextView
+                android:id="@+id/editor_btn_replace_all"
+                style="@style/Widget.Folda.DialogButton.Primary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/editor_replace_all" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Code editor with line-number gutter -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_panel_group"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/editor_gutter"
+                style="@style/Text.Folda.Code"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:minWidth="30dp"
+                android:paddingEnd="10dp"
+                android:text="1"
+                android:textColor="@color/text_subtle" />
+
+            <EditText
+                android:id="@+id/editor_content"
+                style="@style/Text.Folda.Code"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:gravity="top|start"
+                android:inputType="textMultiLine|textNoSuggestions"
+                android:minHeight="420dp"
+                android:scrollbars="none" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

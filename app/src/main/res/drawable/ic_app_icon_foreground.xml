@@ -10,14 +10,14 @@
         android:scaleX="0.92"
         android:scaleY="0.92">
         <path
-            android:fillColor="@color/icon_back"
+            android:fillColor="@color/launcher_back"
             android:pathData="M30,30H46L53,38H78A6,6 0 0 1 84,44V74A6,6 0 0 1 78,80H30A6,6 0 0 1 24,74V36A6,6 0 0 1 30,30Z" />
         <path
-            android:fillColor="@color/accent"
+            android:fillColor="@color/launcher_accent"
             android:pathData="M30,42H78A6,6 0 0 1 84,48V74A6,6 0 0 1 78,80H30A6,6 0 0 1 24,74V48A6,6 0 0 1 30,42Z" />
         <path
             android:pathData="M36,56H72M36,66H56"
-            android:strokeColor="@color/bg_canvas"
+            android:strokeColor="@color/launcher_bg"
             android:strokeWidth="4"
             android:strokeLineCap="round" />
     </group>

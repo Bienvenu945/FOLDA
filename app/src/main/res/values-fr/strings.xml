@@ -30,4 +30,251 @@
     <string name="about_author_label">Auteur : %1$s</string>
     <string name="about_license_label">Licence : Apache 2.0</string>
     <string name="about_github">Voir sur GitHub</string>
+
+    <string name="theme_label">Apparence</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_system_sub">Suit automatiquement le thème de l’appareil</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_dark_sub">Surface obsidienne sobre et reposante</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_light_sub">Surface papier éditoriale lumineuse</string>
+
+    <string name="search_hint">Rechercher un dossier ou un chemin…</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="search_filters">Filtres</string>
+    <string name="search_reset">Réinitialiser</string>
+    <string name="search_results_one">1 résultat</string>
+    <string name="search_results_many">%1$d résultats</string>
+    <string name="search_empty_title">Aucun dossier trouvé</string>
+    <string name="search_empty_body">Essayez un autre mot-clé, ajustez les filtres ou créez ce raccourci.</string>
+    <string name="search_create_cta">Créer « %1$s »</string>
+
+    <string name="filter_scope_label">Portée</string>
+    <string name="filter_scope_all">Tous</string>
+    <string name="filter_scope_system">Système</string>
+    <string name="filter_scope_custom">Personnalisés</string>
+    <string name="filter_scope_recents">Récents</string>
+
+    <string name="filter_sort_label">Tri</string>
+    <string name="filter_sort_default">Défaut</string>
+    <string name="filter_sort_name">A–Z</string>
+    <string name="filter_sort_path">Chemin</string>
+    <string name="filter_sort_recent">Récents</string>
+
+    <string name="filter_match_label">Rechercher dans</string>
+    <string name="filter_match_both">Nom et chemin</string>
+    <string name="filter_match_name">Nom seul</string>
+    <string name="filter_match_path">Chemin seul</string>
+
+    <string name="recents_clear">Effacer</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_files">Fichiers</string>
+    <string name="nav_tools">Outils</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Home SAF & Share -->
+    <string name="home_open_folder_saf">Ouvrir un dossier</string>
+    <string name="home_open_files_saf">Ouvrir des fichiers</string>
+    <string name="home_recent_tools">Outils récents</string>
+    <string name="home_share_app">Partager FOLDA</string>
+    <string name="home_share_text">FOLDA — Gestionnaire de fichiers Android 100 % local et hors ligne : https://github.com/Bienvenu945/documentsui-shortcut</string>
+    <string name="home_recents_empty">Les dossiers ouverts apparaîtront ici pour un accès rapide.</string>
+    <string name="shortcut_restricted_note">Restreint système</string>
+    <string name="action_back">Retour</string>
+    <string name="action_ok">OK</string>
+    <string name="action_share">Partager</string>
+    <string name="action_copy">Copier</string>
+    <string name="action_move">Déplacer</string>
+    <string name="action_open">Ouvrir</string>
+    <string name="action_open_with">Ouvrir avec</string>
+    <string name="action_preview">Aperçu</string>
+    <string name="action_details">Détails</string>
+    <string name="action_zip">Compresser ZIP</string>
+    <string name="action_export">Exporter</string>
+    <string name="action_select_all">Tout sélect.</string>
+    <string name="action_deselect_all">Désélect.</string>
+    <string name="action_copied">Copié dans le presse-papiers</string>
+    <string name="action_done">Terminé</string>
+    <string name="action_error">Échec : %1$s</string>
+    <string name="action_confirm_delete_title">Supprimer définitivement ?</string>
+    <string name="action_confirm_delete_body">Supprime %1$d élément(s) sélectionné(s) si le fournisseur l’autorise.</string>
+    <string name="action_cancelled">Annulé</string>
+    <string name="action_working">Traitement…</string>
+    <string name="action_pin">Épingler à l’accueil</string>
+    <string name="action_pinned">Épinglé à l’accueil</string>
+
+    <!-- Explorer -->
+    <string name="explorer_empty_title">Ouvrir un dossier à parcourir</string>
+    <string name="explorer_empty_body">FOLDA utilise le Storage Access Framework (SAF) d’Android — aucune permission de stockage large requise.</string>
+    <string name="explorer_saved_roots">Dossiers autorisés</string>
+    <string name="explorer_folder_empty">Ce dossier est vide</string>
+    <string name="explorer_search_hint">Rechercher ou ext:pdf, type:image, &gt;5mb…</string>
+    <string name="explorer_recent_searches">Recherches récentes</string>
+    <string name="explorer_cat_all">Tous</string>
+    <string name="explorer_cat_images">Images</string>
+    <string name="explorer_cat_docs">Documents</string>
+    <string name="explorer_cat_media">Médias</string>
+    <string name="explorer_cat_code">Code</string>
+    <string name="explorer_cat_archives">Archives</string>
+    <string name="explorer_cat_other">Autres</string>
+    <string name="explorer_size_all">Toutes tailles</string>
+    <string name="explorer_size_small">&lt; 1 Mo</string>
+    <string name="explorer_size_medium">1–10 Mo</string>
+    <string name="explorer_size_large">10–100 Mo</string>
+    <string name="explorer_size_xlarge">&gt; 100 Mo</string>
+    <string name="explorer_date_all">Toutes dates</string>
+    <string name="explorer_date_today">Aujourd’hui</string>
+    <string name="explorer_date_week">7 jours</string>
+    <string name="explorer_date_month">30 jours</string>
+    <string name="explorer_date_year">Cette année</string>
+    <string name="explorer_scope_current">Dossier actuel</string>
+    <string name="explorer_scope_recursive">Sous-dossiers inclus</string>
+    <string name="explorer_ext_label">Extensions</string>
+    <string name="explorer_sort_title">Trier par</string>
+    <string name="explorer_sort_size">Taille</string>
+    <string name="explorer_sort_date">Date</string>
+    <string name="explorer_sort_type">Type</string>
+    <string name="explorer_sort_asc">Croissant</string>
+    <string name="explorer_sort_desc">Décroissant</string>
+    <string name="explorer_selected_count">%1$d sélectionné(s)</string>
+    <string name="explorer_new_folder">Nouveau dossier</string>
+    <string name="explorer_folder_name_hint">Nom du dossier</string>
+    <string name="explorer_zip_created">ZIP créé (%1$d fichier(s))</string>
+    <string name="explorer_copied_count">%1$d élément(s) copié(s)</string>
+    <string name="explorer_moved_count">%1$d élément(s) déplacé(s)</string>
+    <string name="explorer_deleted_count">%1$d élément(s) supprimé(s)</string>
+    <string name="explorer_view_list">Vue liste</string>
+    <string name="explorer_view_grid">Vue grille</string>
+    <string name="explorer_restricted_note">Android restreint l’accès direct à Android/data et Android/obb. Ouverture via l’app Fichiers système.</string>
+    <string name="explorer_saf_note">URI SAF (aucun chemin absolu exposé par le fournisseur)</string>
+
+    <!-- Preview Sheet -->
+    <string name="preview_unsupported">L’aperçu intégré n’est pas disponible pour ce format. Vous pouvez l’ouvrir avec une autre app ou le partager.</string>
+    <string name="preview_too_large_text">Le fichier dépasse la limite d’aperçu de 1 Mo. Utilisez Ouvrir avec.</string>
+    <string name="preview_edit">Éditer le texte</string>
+    <string name="preview_copy_name">Copier le nom</string>
+    <string name="preview_copy_uri">Copier l’URI</string>
+    <string name="preview_mime">Type MIME</string>
+    <string name="preview_modified">Modifié</string>
+    <string name="preview_size">Taille</string>
+    <string name="preview_location">URI source</string>
+
+    <!-- Tools -->
+    <string name="tools_title">Boîte à outils locale</string>
+    <string name="tools_subtitle">Utilitaires hors ligne reposant sur les API Android natives.</string>
+    <string name="tool_storage_title">Storage Intelligence</string>
+    <string name="tool_storage_sub">Espace accessible, catégories, gros fichiers et doublons SHA-256</string>
+    <string name="tool_archive_title">Archive Studio</string>
+    <string name="tool_archive_sub">Créer ZIP · Inspecter et extraire ZIP, 7z, RAR4 et TAR</string>
+    <string name="tool_pdf_title">PDF Studio</string>
+    <string name="tool_pdf_sub">Lire, réorganiser, fusionner et convertir des images en PDF</string>
+    <string name="tool_editor_title">Text &amp; Code Studio</string>
+    <string name="tool_editor_sub">Éditer TXT, MD, JSON, XML, CSV et code jusqu’à 1 Mo</string>
+    <string name="tool_hash_title">Hachage &amp; Empreintes</string>
+    <string name="tool_hash_sub">Calcul MD5, SHA-1 et SHA-256 en flux continu</string>
+    <string name="tool_converter_title">Convertisseur d’unités</string>
+    <string name="tool_converter_sub">Convertir o, Ko, Mo, Go et unités binaires IEC</string>
+    <string name="tool_manifest_title">Export liste de dossier</string>
+    <string name="tool_manifest_sub">Générer un manifeste CSV depuis un dossier SAF</string>
+    <string name="tool_device_title">Device Intelligence</string>
+    <string name="tool_device_sub">Version Android, espace StatFs et accès SAF actifs</string>
+    <string name="tool_vault_title">Coffre-fort chiffré</string>
+    <string name="tool_vault_sub">Stockage local privé chiffré en AES-256-GCM</string>
+    <string name="tool_qr_title">Scanner QR</string>
+    <string name="tool_qr_sub">Scanner QR et codes-barres via caméra ou image (ZXing)</string>
+    <string name="tool_wifi_title">Transfert Wi-Fi</string>
+    <string name="tool_wifi_sub">Partage temporaire sur le réseau local via lien QR</string>
+    <string name="tools_roadmap_title">Note technique</string>
+    <string name="tools_roadmap_body">Tous les studios locaux sont actifs via les API natives, Apache Commons Compress/XZ (7z/TAR), Junrar (RAR4), PDFBox-Android (PDF vectoriel) et ZXing (QR). Les archives chiffrées et la compression propriétaire RAR5 ne sont pas prises en charge.</string>
+
+    <!-- Studio Labels -->
+    <string name="storage_accessible_title">Stockage principal accessible</string>
+    <string name="storage_used_of">%1$s utilisés sur %2$s (%3$s libres)</string>
+    <string name="storage_pick_folder">Analyser un dossier (SAF)</string>
+    <string name="storage_detect_dups">Détecter les doublons SHA-256</string>
+    <string name="storage_categories">Répartition par catégorie</string>
+    <string name="storage_largest">Fichiers les plus volumineux</string>
+    <string name="storage_duplicates">Groupes de doublons</string>
+    <string name="storage_no_duplicates">Aucun doublon exact trouvé dans ce dossier.</string>
+    <string name="storage_export_report">Exporter le rapport (TXT)</string>
+    <string name="storage_scope_note">L’analyse porte uniquement sur le dossier autorisé via SAF (max 1 500 éléments). Aucun fichier n’est supprimé automatiquement.</string>
+
+    <string name="archive_create">Créer un ZIP</string>
+    <string name="archive_inspect">Inspecter une archive</string>
+    <string name="archive_extract">Extraire une archive</string>
+    <string name="archive_entries_count">%1$d entrées</string>
+    <string name="archive_extracted_count">%1$d fichier(s) extrait(s)</string>
+    <string name="archive_zip_note">Création ZIP, plus inspection et extraction ZIP, 7z, RAR4, TAR et TAR.GZ (protection Zip-Slip). Les archives chiffrées et RAR5 ne sont pas pris en charge.</string>
+
+    <string name="pdf_open">Ouvrir un PDF</string>
+    <string name="pdf_from_images">Images → PDF</string>
+    <string name="pdf_merge">Fusionner PDF</string>
+    <string name="pdf_merge_min">Sélectionnez au moins 2 fichiers PDF</string>
+    <string name="pdf_save_order">Enregistrer PDF</string>
+    <string name="pdf_move_left">← Déplacer</string>
+    <string name="pdf_move_right">Déplacer →</string>
+    <string name="pdf_remove_page">Retirer</string>
+    <string name="pdf_cannot_empty">Un PDF doit conserver au moins 1 page</string>
+    <string name="pdf_page_counter">Page %1$d / %2$d</string>
+    <string name="pdf_prev">Préc.</string>
+    <string name="pdf_next">Suiv.</string>
+    <string name="pdf_created">PDF créé (%1$d page(s))</string>
+    <string name="pdf_error">Impossible d’afficher ce PDF (il est peut-être chiffré ou corrompu).</string>
+
+    <!-- Vault -->
+    <string name="vault_create_title">Créer un coffre-fort chiffré</string>
+    <string name="vault_unlock_title">Déverrouiller le coffre</string>
+    <string name="vault_note">Les fichiers sont chiffrés localement en AES-256-GCM avec dérivation PBKDF2. Un mot de passe oublié ne peut pas être récupéré.</string>
+    <string name="vault_passphrase_hint">Mot de passe (min. 4 car.)</string>
+    <string name="vault_passphrase_short">Saisissez au moins 4 caractères</string>
+    <string name="vault_wrong_passphrase">Mot de passe incorrect</string>
+    <string name="vault_create">Créer le coffre</string>
+    <string name="vault_unlock">Déverrouiller</string>
+    <string name="vault_lock">Verrouiller</string>
+    <string name="vault_import">Importer et chiffrer</string>
+    <string name="vault_export">Exporter</string>
+    <string name="vault_empty">Aucun fichier chiffré pour le moment.</string>
+
+    <!-- QR Scanner -->
+    <string name="qr_scan_image">Image</string>
+    <string name="qr_camera_needed">La permission caméra est requise pour scanner en direct, ou choisissez une image.</string>
+    <string name="qr_camera_denied">Accès caméra refusé. Vous pouvez toujours scanner depuis une image.</string>
+    <string name="qr_grant_camera">Autoriser caméra</string>
+    <string name="qr_result_label">Résultat décodé</string>
+    <string name="qr_not_found">Aucun QR ou code-barres trouvé dans cette image</string>
+
+    <!-- Wi-Fi Transfer -->
+    <string name="wifi_note">Partage temporairement les fichiers sélectionnés uniquement sur votre Wi-Fi local. Les autres appareils ouvrent le lien ou scannent le QR code.</string>
+    <string name="wifi_pick_and_start">Choisir des fichiers et démarrer</string>
+    <string name="wifi_stop">Arrêter le partage</string>
+    <string name="wifi_stats">%1$d fichier(s) · %2$d téléchargement(s)</string>
+
+    <string name="editor_open_file">Ouvrir un fichier</string>
+    <string name="editor_save">Enregistrer</string>
+    <string name="editor_save_as">Enregistrer sous</string>
+    <string name="editor_saved">Fichier enregistré</string>
+    <string name="editor_find_hint">Rechercher…</string>
+    <string name="editor_replace_hint">Remplacer par…</string>
+    <string name="editor_replace_all">Tout remplacer</string>
+    <string name="editor_validate">Valider</string>
+    <string name="editor_valid_ok">Syntaxe valide</string>
+    <string name="editor_unsaved_title">Modifications non enregistrées</string>
+    <string name="editor_unsaved_body">Quitter sans enregistrer vos modifications ?</string>
+    <string name="editor_discard">Ignorer</string>
+    <string name="editor_too_large">Les fichiers de plus de 1 Mo ne peuvent pas être édités en mémoire.</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_explorer">Explorateur par défaut</string>
+    <string name="settings_default_view">Affichage par défaut</string>
+    <string name="settings_default_sort">Tri par défaut</string>
+    <string name="settings_history">Données locales et historique</string>
+    <string name="settings_clear_recents">Effacer les dossiers récents</string>
+    <string name="settings_clear_searches">Effacer les recherches récentes</string>
+    <string name="settings_saf_grants">Dossiers SAF autorisés (%1$d)</string>
+    <string name="settings_revoke_all">Tout révoquer</string>
+    <string name="settings_privacy_title">Confidentialité et permissions</string>
+    <string name="settings_privacy_body">Aucune pub · Aucune télémétrie · Aucun compte · Aucun cloud. CAMERA sert uniquement au scanner QR. INTERNET sert uniquement au serveur de transfert Wi-Fi local lorsqu’il est actif.</string>
 </resources>

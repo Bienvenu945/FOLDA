@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================
+         FOLDA v2.0.0 DESIGN SYSTEM — DARK OBSIDIAN PALETTE (Spec §2.1)
+         ================================================================ -->
+
+    <!-- Fixed Launcher Icon Brand Colors (invariant across themes) -->
+    <color name="launcher_bg">#0F1115</color>
+    <color name="launcher_back">#232833</color>
+    <color name="launcher_accent">#E5E7EB</color>
+
+    <!-- Core Tokens (Spec §2.1) -->
+    <color name="bg_canvas">#0F1115</color>
+    <color name="bg_canvas_top">#12151B</color>
+    <color name="bg_canvas_bottom">#0C0E12</color>
+    <color name="bg_canvas_glow_primary">#182A3648</color>
+    <color name="bg_canvas_glow_secondary">#10364154</color>
+    <color name="bg_canvas_glow_transparent">#000F1115</color>
+
+    <!-- Surfaces -->
+    <color name="surface">#16191F</color>
+    <color name="surface_hover">#1D2129</color>
+    <color name="surface_pressed">#232833</color>
+    <color name="surface_card_top">#181C23</color>
+    <color name="surface_card_bottom">#16191F</color>
+    <color name="surface_panel">#16191F</color>
+    <color name="surface_nav_bar">#F212151B</color>
+    <color name="surface_glass_top">#1D2129</color>
+    <color name="surface_glass_bottom">#16191F</color>
+    <color name="surface_glass_pill">#14FFFFFF</color>
+    <color name="surface_chip_top">#222732</color>
+    <color name="surface_chip_bottom">#1B1F28</color>
+    <color name="surface_chip_subtle">#14FFFFFF</color>
+    <color name="surface_input">#12151B</color>
+    <color name="surface_dialog_top">#1A1E26</color>
+    <color name="surface_dialog_bottom">#14171D</color>
+    <color name="surface_scrim">#9E06080B</color>
+    <color name="icon_back">#232833</color>
+
+    <!-- Active Filter / Tab Indicator -->
+    <color name="chip_active_bg">#E5E7EB</color>
+    <color name="chip_active_text">#0F1115</color>
+    <color name="chip_active_border">#E5E7EB</color>
+    <color name="nav_active_bg">#1FFFFFFF</color>
+    <color name="nav_active_fg">#F3F4F6</color>
+    <color name="nav_inactive_fg">#7F8796</color>
+
+    <!-- Borders (Spec §2.1: 0.08 subtle / 0.16 strong) -->
+    <color name="border_subtle">#14FFFFFF</color>
+    <color name="border_strong">#29FFFFFF</color>
+    <color name="border_hairline_soft">#14FFFFFF</color>
+    <color name="border_hairline_top">#29FFFFFF</color>
+    <color name="border_card_top">#24FFFFFF</color>
+    <color name="border_card_bottom">#12FFFFFF</color>
+    <color name="border_dialog_edge">#29FFFFFF</color>
+    <color name="border_focus">#8CE5E7EB</color>
+    <color name="border_glass_pill">#1FFFFFFF</color>
+    <color name="divider_center">#1FFFFFFF</color>
+    <color name="divider_edge">#00FFFFFF</color>
+
+    <!-- Typography Hierarchy -->
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#D1D5DB</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_subtle">#6B7280</color>
+
+    <!-- Primary CTA -->
+    <color name="accent">#E5E7EB</color>
+    <color name="accent_top">#F3F4F6</color>
+    <color name="accent_bottom">#DCDFE6</color>
+    <color name="accent_pressed_top">#E5E7EB</color>
+    <color name="accent_pressed_bottom">#CBD0D9</color>
+    <color name="accent_foreground">#0F1115</color>
+    <color name="accent_foreground_muted">#BF0F1115</color>
+    <color name="accent_capsule_bg">#140F1115</color>
+    <color name="accent_shadow">#2CE5E7EB</color>
+    <color name="cta_rim">#1A0F1115</color>
+
+    <!-- Search Highlight -->
+    <color name="highlight_bg">#33E5E7EB</color>
+    <color name="highlight_text">#FFFFFF</color>
+
+    <!-- Category / Chart Muted Editorial Accents (for Storage Intelligence) -->
+    <color name="cat_images">#60A5FA</color>
+    <color name="cat_documents">#A78BFA</color>
+    <color name="cat_media">#34D399</color>
+    <color name="cat_code">#FBBF24</color>
+    <color name="cat_archives">#FB923C</color>
+    <color name="cat_other">#9CA3AF</color>
+
+    <!-- Status & Semantic Accents -->
+    <color name="status_dot">#34D399</color>
+    <color name="status_dot_halo">#2834D399</color>
+    <color name="warning_text">#FCD34D</color>
+    <color name="warning_surface">#18F59E0B</color>
+    <color name="danger_text">#EF4444</color>
+    <color name="danger_surface">#1AEF4444</color>
+    <color name="danger_border">#3DEF4444</color>
+    <color name="danger_ripple">#2BEF4444</color>
+
+    <!-- Interaction & Elevation Shadows -->
+    <color name="ripple">#1FFFFFFF</color>
+    <color name="ripple_dark">#1A000000</color>
+    <color name="shadow_ambient">#66000000</color>
+    <color name="shadow_spot">#80000000</color>
+</resources>
