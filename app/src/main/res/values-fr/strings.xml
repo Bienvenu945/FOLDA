@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_file_manager">Gestionnaire de fichiers système introuvable</string>
+    <string name="home_tagline">Accès local direct</string>
+    <string name="home_title">Vos fichiers, sans détour.</string>
+    <string name="home_subtitle">Lanceur rapide et sobre pour l’app Fichiers système avec raccourcis personnalisés et 81 langues.</string>
+    <string name="hub_open_title">Ouvrir le stockage</string>
+    <string name="hub_open_sub">Tout parcourir dans l’app Fichiers du système</string>
+    <string name="hub_quick_access">Accès rapide</string>
+    <string name="home_recent_folders">Dossiers récents</string>
+    <string name="home_privacy_note" formatted="false">100 % local · Hors ligne · Sans compte</string>
+    <string name="hub_signature">Conçu par %1$s</string>
+    <string name="shortcut_add">Ajouter</string>
+    <string name="shortcut_add_title">Nouveau raccourci</string>
+    <string name="shortcut_name_hint">Nom (ex. Musique)</string>
+    <string name="shortcut_path_hint">Chemin (ex. Pictures/Screenshots)</string>
+    <string name="shortcut_invalid_path">Entrez un chemin de dossier valide</string>
+    <string name="shortcut_hint_manage">Appui long sur un raccourci personnalisé pour le renommer ou le supprimer.</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_rename">Renommer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="lang_dialog_title">Langue</string>
+    <string name="lang_search_hint">Rechercher parmi les 81 langues...</string>
+    <string name="lang_auto">Auto</string>
+    <string name="about_label">À propos</string>
+    <string name="about_body">Lanceur rapide et minimaliste pour l’app Fichiers système. Zéro permission, zéro pub, zéro suivi.</string>
+    <string name="about_version_label">Version : %1$s</string>
+    <string name="about_author_label">Auteur : %1$s</string>
+    <string name="about_license_label">Licence : Apache 2.0</string>
+    <string name="about_github">Voir sur GitHub</string>
+</resources>

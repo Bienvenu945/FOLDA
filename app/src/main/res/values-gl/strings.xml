@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_file_manager">Non se atopou o xestor de ficheiros do sistema</string>
+</resources>

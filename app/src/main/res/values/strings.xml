@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">FOLDA</string>
+    <string name="no_file_manager">No system file manager found</string>
+
+    <string name="home_tagline" tools:ignore="MissingTranslation">Direct local access</string>
+    <string name="home_title" tools:ignore="MissingTranslation">Your files, instantly.</string>
+    <string name="home_subtitle" tools:ignore="MissingTranslation">Fast, private launcher for Android Files with custom shortcuts and 81 languages.</string>
+    <string name="hub_open_title" tools:ignore="MissingTranslation">Open storage</string>
+    <string name="hub_open_sub" tools:ignore="MissingTranslation">Browse everything in the system Files app</string>
+    <string name="hub_quick_access" tools:ignore="MissingTranslation">Quick access</string>
+    <string name="home_recent_folders" tools:ignore="MissingTranslation">Recent folders</string>
+    <string name="home_privacy_note" formatted="false" tools:ignore="MissingTranslation">100% local · Offline · No account</string>
+    <string name="hub_signature" tools:ignore="MissingTranslation">Designed by %1$s</string>
+    <string name="hub_author" translatable="false">Bienvenu</string>
+
+    <string name="shortcut_download" translatable="false">Download</string>
+    <string name="shortcut_documents" translatable="false">Documents</string>
+    <string name="shortcut_dcim" translatable="false">DCIM</string>
+    <string name="shortcut_data" translatable="false">Android/data</string>
+    <string name="shortcut_add" tools:ignore="MissingTranslation">Add</string>
+    <string name="shortcut_add_title" tools:ignore="MissingTranslation">New shortcut</string>
+    <string name="shortcut_name_hint" tools:ignore="MissingTranslation">Label (e.g. Music)</string>
+    <string name="shortcut_path_hint" tools:ignore="MissingTranslation">Folder path (e.g. Pictures/Screenshots)</string>
+    <string name="shortcut_invalid_path" tools:ignore="MissingTranslation">Enter a valid folder path</string>
+    <string name="shortcut_hint_manage" tools:ignore="MissingTranslation">Long-press a custom shortcut to rename or delete it.</string>
+
+    <string name="action_save" tools:ignore="MissingTranslation">Save</string>
+    <string name="action_cancel" tools:ignore="MissingTranslation">Cancel</string>
+    <string name="action_close" tools:ignore="MissingTranslation">Close</string>
+    <string name="action_rename" tools:ignore="MissingTranslation">Rename</string>
+    <string name="action_delete" tools:ignore="MissingTranslation">Delete</string>
+
+    <string name="lang_dialog_title" tools:ignore="MissingTranslation">Language</string>
+    <string name="lang_search_hint" tools:ignore="MissingTranslation">Search 81 languages...</string>
+    <string name="lang_auto" tools:ignore="MissingTranslation">Auto</string>
+
+    <string name="about_label" tools:ignore="MissingTranslation">About</string>
+    <string name="about_body" tools:ignore="MissingTranslation">Fast, minimalist launcher for your system Files app. Zero permissions, zero ads, zero tracking.</string>
+    <string name="about_version_label" tools:ignore="MissingTranslation">Version: %1$s</string>
+    <string name="about_author_label" tools:ignore="MissingTranslation">Author: %1$s</string>
+    <string name="about_license_label" tools:ignore="MissingTranslation">License: Apache 2.0</string>
+    <string name="about_github" tools:ignore="MissingTranslation">View on GitHub</string>
+</resources>
