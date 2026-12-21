@@ -209,15 +209,88 @@
     <string name="storage_largest" tools:ignore="MissingTranslation">Largest files</string>
     <string name="storage_duplicates" tools:ignore="MissingTranslation">Duplicate groups</string>
     <string name="storage_no_duplicates" tools:ignore="MissingTranslation">No exact duplicates found in this folder.</string>
-    <string name="storage_export_report" tools:ignore="MissingTranslation">Export report (TXT)</string>
-    <string name="storage_scope_note" tools:ignore="MissingTranslation">Analysis covers only the folder granted via SAF (max 1,500 items). Files are never deleted automatically.</string>
+    <string name="storage_export_report" tools:ignore="MissingTranslation">Export report</string>
+    <string name="storage_scope_note" tools:ignore="MissingTranslation">Analysis covers only the folder granted via SAF (up to 15,000 items). Files are never deleted automatically.</string>
+    <string name="storage_status_healthy" tools:ignore="MissingTranslation">Healthy</string>
+    <string name="storage_status_high" tools:ignore="MissingTranslation">High</string>
+    <string name="storage_status_critical" tools:ignore="MissingTranslation">Critical</string>
+    <string name="storage_quick_roots" tools:ignore="MissingTranslation">Granted SAF folders (1-tap scan)</string>
+    <string name="storage_ignore_tiny" tools:ignore="MissingTranslation">Ignore tiny files (&lt; 4 KB) in duplicates</string>
+    <string name="storage_stale_label" tools:ignore="MissingTranslation">Dormant threshold</string>
+    <string name="storage_stale_days" tools:ignore="MissingTranslation">%1$dd</string>
+    <string name="storage_phase_index" tools:ignore="MissingTranslation">1/3 Indexing tree</string>
+    <string name="storage_phase_prehash" tools:ignore="MissingTranslation">2/3 Fast fingerprint</string>
+    <string name="storage_phase_sha" tools:ignore="MissingTranslation">3/3 SHA-256 verification</string>
+    <string name="storage_tab_overview" tools:ignore="MissingTranslation">Overview</string>
+    <string name="storage_tab_folders" tools:ignore="MissingTranslation">Subfolders</string>
+    <string name="storage_tab_largest" tools:ignore="MissingTranslation">Largest</string>
+    <string name="storage_tab_duplicates" tools:ignore="MissingTranslation">Duplicates</string>
+    <string name="storage_tab_hygiene" tools:ignore="MissingTranslation">Hygiene</string>
+    <string name="storage_kpi_scanned" tools:ignore="MissingTranslation">Scanned volume</string>
+    <string name="storage_kpi_reclaimable" tools:ignore="MissingTranslation">Reclaimable</string>
+    <string name="storage_kpi_elements" tools:ignore="MissingTranslation">Indexed items</string>
+    <string name="storage_kpi_clutter" tools:ignore="MissingTranslation">Anomalies</string>
+    <string name="storage_truncated_warn" tools:ignore="MissingTranslation">Limit of 15,000 items reached: some deep entries were skipped.</string>
+    <string name="storage_delta_less" tools:ignore="MissingTranslation">-%1$s since last scan</string>
+    <string name="storage_delta_more" tools:ignore="MissingTranslation">+%1$s since last scan</string>
+    <string name="storage_delta_same" tools:ignore="MissingTranslation">Unchanged since last scan</string>
+    <string name="storage_donut_hint" tools:ignore="MissingTranslation">Tap a ring segment or category to inspect</string>
+    <string name="storage_inspect_category" tools:ignore="MissingTranslation">View %1$s in Largest</string>
+    <string name="storage_subfolders_empty" tools:ignore="MissingTranslation">No weighted subfolders found.</string>
+    <string name="storage_root_label" tools:ignore="MissingTranslation">Root</string>
+    <string name="storage_filter_all" tools:ignore="MissingTranslation">All</string>
+    <string name="storage_keep_newest" tools:ignore="MissingTranslation">Keep newest</string>
+    <string name="storage_keep_oldest" tools:ignore="MissingTranslation">Keep oldest</string>
+    <string name="storage_keep_shortest" tools:ignore="MissingTranslation">Keep shortest path</string>
+    <string name="storage_waste_badge" tools:ignore="MissingTranslation">Waste %1$s</string>
+    <string name="storage_batch_summary" tools:ignore="MissingTranslation">%1$d selected · Free %2$s</string>
+    <string name="storage_batch_delete" tools:ignore="MissingTranslation">Delete selected</string>
+    <string name="storage_confirm_batch_delete" tools:ignore="MissingTranslation">Permanently delete %1$d selected item(s) and free %2$s? At least one copy per duplicate group stays safe if you used smart presets.</string>
+    <string name="storage_deleted_result" tools:ignore="MissingTranslation">Deleted %1$d item(s), freed %2$s</string>
+    <string name="storage_hygiene_empty_files" tools:ignore="MissingTranslation">Empty files (0 B)</string>
+    <string name="storage_hygiene_empty_dirs" tools:ignore="MissingTranslation">Empty folders</string>
+    <string name="storage_hygiene_temp_files" tools:ignore="MissingTranslation">Temporary &amp; log files</string>
+    <string name="storage_hygiene_stale_files" tools:ignore="MissingTranslation">Dormant files (&gt; %1$d days)</string>
+    <string name="storage_hygiene_clean" tools:ignore="MissingTranslation">Everything looks clean in this folder.</string>
+    <string name="storage_export_choose" tools:ignore="MissingTranslation">Choose report format</string>
+    <string name="storage_export_txt" tools:ignore="MissingTranslation">Readable report (.txt)</string>
+    <string name="storage_export_csv" tools:ignore="MissingTranslation">Spreadsheet table (.csv)</string>
+    <string name="storage_export_json" tools:ignore="MissingTranslation">Structured data (.json)</string>
+    <string name="storage_rescan" tools:ignore="MissingTranslation">Rescan</string>
 
-    <string name="archive_create" tools:ignore="MissingTranslation">Create ZIP</string>
+    <string name="archive_create" tools:ignore="MissingTranslation">Create archive (Files)</string>
+    <string name="archive_create_folder" tools:ignore="MissingTranslation">Compress SAF folder</string>
     <string name="archive_inspect" tools:ignore="MissingTranslation">Inspect archive</string>
     <string name="archive_extract" tools:ignore="MissingTranslation">Extract archive</string>
     <string name="archive_entries_count" tools:ignore="MissingTranslation">%1$d entries</string>
     <string name="archive_extracted_count" tools:ignore="MissingTranslation">Extracted %1$d file(s)</string>
-    <string name="archive_zip_note" tools:ignore="MissingTranslation">Supports creating ZIP, plus inspecting and extracting ZIP, 7z, RAR4, TAR, and TAR.GZ (Zip-Slip protected). Encrypted archives and RAR5 are not supported.</string>
+    <string name="archive_zip_note" tools:ignore="MissingTranslation">Create ZIP, 7z, TAR &amp; TAR.GZ from files or folders · Inspect, preview, verify &amp; selectively extract ZIP, 7z, RAR4 &amp; TAR/GZ/BZ2/XZ (Zip-Slip protected). Encrypted archives &amp; RAR5 are not supported.</string>
+    <string name="archive_create_options" tools:ignore="MissingTranslation">Archive creation options</string>
+    <string name="archive_format_label" tools:ignore="MissingTranslation">Format</string>
+    <string name="archive_level_label" tools:ignore="MissingTranslation">ZIP compression level</string>
+    <string name="archive_level_store" tools:ignore="MissingTranslation">Fast (Store)</string>
+    <string name="archive_level_balanced" tools:ignore="MissingTranslation">Balanced</string>
+    <string name="archive_level_max" tools:ignore="MissingTranslation">Maximum</string>
+    <string name="archive_test_integrity" tools:ignore="MissingTranslation">Verify integrity</string>
+    <string name="archive_convert_zip" tools:ignore="MissingTranslation">Convert to ZIP</string>
+    <string name="archive_extract_all" tools:ignore="MissingTranslation">Extract all</string>
+    <string name="archive_view_tree" tools:ignore="MissingTranslation">Folder tree</string>
+    <string name="archive_view_flat" tools:ignore="MissingTranslation">Flat list</string>
+    <string name="archive_search_hint" tools:ignore="MissingTranslation">Search inside archive…</string>
+    <string name="archive_truncated_warn" tools:ignore="MissingTranslation">Preview capped at 5,000 entries; full extraction still processes the entire archive.</string>
+    <string name="archive_extract_options" tools:ignore="MissingTranslation">Extraction options</string>
+    <string name="archive_use_subfolder" tools:ignore="MissingTranslation">Extract into dedicated subfolder</string>
+    <string name="archive_conflict_label" tools:ignore="MissingTranslation">If file already exists</string>
+    <string name="archive_conflict_rename" tools:ignore="MissingTranslation">Auto-rename</string>
+    <string name="archive_conflict_skip" tools:ignore="MissingTranslation">Skip</string>
+    <string name="archive_conflict_overwrite" tools:ignore="MissingTranslation">Overwrite</string>
+    <string name="archive_continue_dest" tools:ignore="MissingTranslation">Choose destination folder</string>
+    <string name="archive_integrity_ok" tools:ignore="MissingTranslation">Integrity OK · %1$d/%2$d file(s) verified (%3$s)</string>
+    <string name="archive_integrity_fail" tools:ignore="MissingTranslation">%1$d error(s) found across %2$d file(s)</string>
+    <string name="archive_batch_summary" tools:ignore="MissingTranslation">%1$d selected</string>
+    <string name="archive_batch_extract" tools:ignore="MissingTranslation">Extract selected</string>
+    <string name="archive_stats_line" tools:ignore="MissingTranslation">%1$d files · %2$d folders · %3$s uncompressed</string>
+    <string name="archive_ratio_badge" tools:ignore="MissingTranslation">-%1$d%% saved</string>
 
     <string name="pdf_open" tools:ignore="MissingTranslation">Open PDF</string>
     <string name="pdf_from_images" tools:ignore="MissingTranslation">Images → PDF</string>
@@ -233,6 +306,61 @@
     <string name="pdf_next" tools:ignore="MissingTranslation">Next</string>
     <string name="pdf_created" tools:ignore="MissingTranslation">PDF created (%1$d page(s))</string>
     <string name="pdf_error" tools:ignore="MissingTranslation">Could not render this PDF (it may be encrypted or corrupted).</string>
+    <string name="pdf_search" tools:ignore="MissingTranslation">Search</string>
+    <string name="pdf_search_hint" tools:ignore="MissingTranslation">Word or phrase inside PDF</string>
+    <string name="pdf_search_go" tools:ignore="MissingTranslation">Find</string>
+    <string name="pdf_search_results" tools:ignore="MissingTranslation">%1$d match(es)</string>
+    <string name="pdf_search_none" tools:ignore="MissingTranslation">No match found in text layer</string>
+    <string name="pdf_split" tools:ignore="MissingTranslation">Extract</string>
+    <string name="pdf_split_title" tools:ignore="MissingTranslation">Extract pages to new PDF</string>
+    <string name="pdf_split_hint" tools:ignore="MissingTranslation">e.g. 1-3, 5, 8-10</string>
+    <string name="pdf_split_preset_current" tools:ignore="MissingTranslation">Current page</string>
+    <string name="pdf_split_preset_odd" tools:ignore="MissingTranslation">Odd pages</string>
+    <string name="pdf_split_preset_even" tools:ignore="MissingTranslation">Even pages</string>
+    <string name="pdf_split_invalid" tools:ignore="MissingTranslation">Enter valid page numbers (1–%1$d)</string>
+    <string name="pdf_meta" tools:ignore="MissingTranslation">Info &amp; Privacy</string>
+    <string name="pdf_meta_title" tools:ignore="MissingTranslation">PDF Inspector</string>
+    <string name="pdf_meta_doc_title" tools:ignore="MissingTranslation">Title</string>
+    <string name="pdf_meta_author" tools:ignore="MissingTranslation">Author</string>
+    <string name="pdf_meta_subject" tools:ignore="MissingTranslation">Subject</string>
+    <string name="pdf_meta_creator" tools:ignore="MissingTranslation">Creator app</string>
+    <string name="pdf_meta_producer" tools:ignore="MissingTranslation">Producer</string>
+    <string name="pdf_meta_version" tools:ignore="MissingTranslation">PDF version</string>
+    <string name="pdf_meta_pages" tools:ignore="MissingTranslation">Pages</string>
+    <string name="pdf_meta_dimensions" tools:ignore="MissingTranslation">Page size (page 1)</string>
+    <string name="pdf_meta_clean_save" tools:ignore="MissingTranslation">Strip metadata &amp; save</string>
+    <string name="pdf_meta_cleaned" tools:ignore="MissingTranslation">Clean PDF saved without metadata</string>
+    <string name="pdf_export_png" tools:ignore="MissingTranslation">Export PNG</string>
+    <string name="pdf_export_txt" tools:ignore="MissingTranslation">Export TXT</string>
+    <string name="pdf_txt_exported" tools:ignore="MissingTranslation">Text exported (%1$d page(s))</string>
+    <string name="pdf_png_exported" tools:ignore="MissingTranslation">Page %1$d exported as PNG</string>
+    <string name="pdf_duplicate_page" tools:ignore="MissingTranslation">Duplicate</string>
+    <string name="pdf_reverse_order" tools:ignore="MissingTranslation">Reverse</string>
+    <string name="pdf_reset_edits" tools:ignore="MissingTranslation">Reset</string>
+    <string name="pdf_goto_title" tools:ignore="MissingTranslation">Go to page (1–%1$d)</string>
+    <string name="pdf_goto_hint" tools:ignore="MissingTranslation">Page number</string>
+    <string name="pdf_goto_action" tools:ignore="MissingTranslation">Jump</string>
+    <string name="pdf_merge_queue_title" tools:ignore="MissingTranslation">Merge Queue (%1$d PDFs)</string>
+    <string name="pdf_merge_add_more" tools:ignore="MissingTranslation">+ Add PDFs</string>
+    <string name="pdf_merge_continue" tools:ignore="MissingTranslation">Merge &amp; save</string>
+    <string name="pdf_img_options_title" tools:ignore="MissingTranslation">Images → PDF (%1$d images)</string>
+    <string name="pdf_img_size_label" tools:ignore="MissingTranslation">Page format</string>
+    <string name="pdf_img_size_a4" tools:ignore="MissingTranslation">A4</string>
+    <string name="pdf_img_size_letter" tools:ignore="MissingTranslation">US Letter</string>
+    <string name="pdf_img_size_fit" tools:ignore="MissingTranslation">Fit image</string>
+    <string name="pdf_img_orient_label" tools:ignore="MissingTranslation">Orientation</string>
+    <string name="pdf_img_orient_auto" tools:ignore="MissingTranslation">Auto</string>
+    <string name="pdf_img_orient_portrait" tools:ignore="MissingTranslation">Portrait</string>
+    <string name="pdf_img_orient_landscape" tools:ignore="MissingTranslation">Landscape</string>
+    <string name="pdf_img_margin_label" tools:ignore="MissingTranslation">Margins</string>
+    <string name="pdf_img_margin_none" tools:ignore="MissingTranslation">0 pt</string>
+    <string name="pdf_img_margin_narrow" tools:ignore="MissingTranslation">18 pt</string>
+    <string name="pdf_img_margin_wide" tools:ignore="MissingTranslation">40 pt</string>
+    <string name="pdf_img_create_action" tools:ignore="MissingTranslation">Create PDF</string>
+    <string name="pdf_zoom_badge" tools:ignore="MissingTranslation">%1$d%%</string>
+    <string name="pdf_modified_badge" tools:ignore="MissingTranslation">Edited</string>
+    <string name="pdf_move_up" tools:ignore="MissingTranslation">Up</string>
+    <string name="pdf_move_down" tools:ignore="MissingTranslation">Down</string>
 
     <!-- Vault -->
     <string name="vault_create_title" tools:ignore="MissingTranslation">Create encrypted vault</string>

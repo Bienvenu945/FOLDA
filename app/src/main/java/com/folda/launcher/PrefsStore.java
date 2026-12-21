@@ -277,4 +277,56 @@ public final class PrefsStore {
         }
         prefs(context).edit().putString(key, array.toString()).apply();
     }
+
+    private static final String KEY_STORAGE_SCANS = "storage_scan_snapshots";
+
+    public static final class StorageScanSnapshot {
+        public final String uriString;
+        public final String label;
+        public final long totalBytes;
+        public final int fileCount;
+        public final long timestampMs;
+
+        public StorageScanSnapshot(String uriString, String label, long totalBytes, int fileCount, long timestampMs) {
+            this.uriString = uriString == null ? "" : uriString;
+            this.label = label == null ? "" : label;
+            this.totalBytes = Math.max(0L, totalBytes);
+            this.fileCount = Math.max(0, fileCount);
+            this.timestampMs = Math.max(0L, timestampMs);
+        }
+    }
+
+    public static StorageScanSnapshot getStorageScan(Context context, String uriString) {
+        if (uriString == null || uriString.isEmpty()) return null;
+        String raw = prefs(context).getString(KEY_STORAGE_SCANS, "{}");
+        try {
+            JSONObject root = new JSONObject(raw);
+            JSONObject obj = root.optJSONObject(uriString);
+            if (obj == null) return null;
+            return new StorageScanSnapshot(
+                    uriString,
+                    obj.optString("label", ""),
+                    obj.optLong("bytes", 0L),
+                    obj.optInt("files", 0),
+                    obj.optLong("ts", 0L));
+        } catch (JSONException ignored) {
+            return null;
+        }
+    }
+
+    public static void recordStorageScan(Context context, String uriString, String label, long totalBytes, int fileCount) {
+        if (uriString == null || uriString.isEmpty()) return;
+        String raw = prefs(context).getString(KEY_STORAGE_SCANS, "{}");
+        try {
+            JSONObject root = new JSONObject(raw);
+            JSONObject obj = new JSONObject();
+            obj.put("label", label == null ? "" : label);
+            obj.put("bytes", Math.max(0L, totalBytes));
+            obj.put("files", Math.max(0, fileCount));
+            obj.put("ts", System.currentTimeMillis());
+            root.put(uriString, obj);
+            prefs(context).edit().putString(KEY_STORAGE_SCANS, root.toString()).apply();
+        } catch (JSONException ignored) {
+        }
+    }
 }

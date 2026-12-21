@@ -110,24 +110,34 @@ public final class QuickPreviewSheet {
                 entry.uri.toString());
 
         root.findViewById(R.id.preview_btn_close).setOnClickListener(v -> dialog.dismiss());
-        root.findViewById(R.id.preview_act_open).setOnClickListener(v -> {
-            FoldaUiKit.hapticTap(v);
-            SafFileHelper.openWithSystem(activity, entry.uri, entry.mimeType,
-                    activity.getString(R.string.action_open_with));
-        });
-        root.findViewById(R.id.preview_act_share).setOnClickListener(v -> {
-            FoldaUiKit.hapticTap(v);
-            SafFileHelper.shareUri(activity, entry.uri, entry.mimeType,
-                    activity.getString(R.string.action_share));
-        });
+        boolean isInternalCache = "file".equals(entry.uri.getScheme());
+        View openAct = root.findViewById(R.id.preview_act_open);
+        View shareAct = root.findViewById(R.id.preview_act_share);
+        View copyUriAct = root.findViewById(R.id.preview_act_copy_uri);
+        if (isInternalCache) {
+            openAct.setVisibility(View.GONE);
+            shareAct.setVisibility(View.GONE);
+            copyUriAct.setVisibility(View.GONE);
+        } else {
+            openAct.setOnClickListener(v -> {
+                FoldaUiKit.hapticTap(v);
+                SafFileHelper.openWithSystem(activity, entry.uri, entry.mimeType,
+                        activity.getString(R.string.action_open_with));
+            });
+            shareAct.setOnClickListener(v -> {
+                FoldaUiKit.hapticTap(v);
+                SafFileHelper.shareUri(activity, entry.uri, entry.mimeType,
+                        activity.getString(R.string.action_share));
+            });
+            copyUriAct.setOnClickListener(v ->
+                    FoldaToolDialogs.copyToClipboard(activity, entry.name, entry.uri.toString()));
+        }
         root.findViewById(R.id.preview_act_hash).setOnClickListener(v -> {
             FoldaUiKit.hapticTap(v);
             FoldaToolDialogs.computeAndShowHashes(activity, backdropRoot, entry.uri);
         });
         root.findViewById(R.id.preview_act_copy_name).setOnClickListener(v ->
                 FoldaToolDialogs.copyToClipboard(activity, entry.name, entry.name));
-        root.findViewById(R.id.preview_act_copy_uri).setOnClickListener(v ->
-                FoldaToolDialogs.copyToClipboard(activity, entry.name, entry.uri.toString()));
 
         TextView editBtn = root.findViewById(R.id.preview_act_edit);
         if (SafFileHelper.isTextEditable(entry) && entry.size <= MAX_TEXT_PREVIEW_BYTES) {
