@@ -88,6 +88,15 @@
     <color name="cat_archives">#FB923C</color>
     <color name="cat_other">#9CA3AF</color>
 
+    <!-- Syntax Highlighting (Dark Obsidian) -->
+    <color name="syntax_keyword">#C4B5FD</color>
+    <color name="syntax_string">#6EE7B7</color>
+    <color name="syntax_comment">#7F8796</color>
+    <color name="syntax_number">#FDBA74</color>
+    <color name="syntax_key">#93C5FD</color>
+    <color name="syntax_tag">#5EEAD4</color>
+    <color name="syntax_active_match">#CA8A04</color>
+
     <!-- Status & Semantic Accents -->
     <color name="status_dot">#34D399</color>
     <color name="status_dot_halo">#2834D399</color>

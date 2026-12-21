@@ -403,6 +403,46 @@
     <string name="editor_unsaved_body" tools:ignore="MissingTranslation">Leave without saving your changes?</string>
     <string name="editor_discard" tools:ignore="MissingTranslation">Discard</string>
     <string name="editor_too_large" tools:ignore="MissingTranslation">Files larger than 1 MB cannot be edited safely in memory.</string>
+    <string name="editor_undo" tools:ignore="MissingTranslation">Undo</string>
+    <string name="editor_redo" tools:ignore="MissingTranslation">Redo</string>
+    <string name="editor_format" tools:ignore="MissingTranslation">Format</string>
+    <string name="editor_minify" tools:ignore="MissingTranslation">Minify</string>
+    <string name="editor_formatted" tools:ignore="MissingTranslation">Formatted cleanly</string>
+    <string name="editor_transforms" tools:ignore="MissingTranslation">Tools</string>
+    <string name="editor_preview" tools:ignore="MissingTranslation">Preview</string>
+    <string name="editor_edit_mode" tools:ignore="MissingTranslation">Edit</string>
+    <string name="editor_wrap_on" tools:ignore="MissingTranslation">Wrap: ON</string>
+    <string name="editor_wrap_off" tools:ignore="MissingTranslation">Wrap: OFF</string>
+    <string name="editor_case_toggle" tools:ignore="MissingTranslation">Aa</string>
+    <string name="editor_regex_toggle" tools:ignore="MissingTranslation">.*</string>
+    <string name="editor_replace_one" tools:ignore="MissingTranslation">Replace</string>
+    <string name="editor_matches_none" tools:ignore="MissingTranslation">0 / 0</string>
+    <string name="editor_matches_count" tools:ignore="MissingTranslation">%1$d / %2$d</string>
+    <string name="editor_goto_title" tools:ignore="MissingTranslation">Go to line (1–%1$d)</string>
+    <string name="editor_goto_hint" tools:ignore="MissingTranslation">Line number</string>
+    <string name="editor_goto_action" tools:ignore="MissingTranslation">Jump</string>
+    <string name="editor_transforms_title" tools:ignore="MissingTranslation">Text &amp; Code Tools</string>
+    <string name="editor_tx_sort_asc" tools:ignore="MissingTranslation">Sort lines (A → Z)</string>
+    <string name="editor_tx_sort_desc" tools:ignore="MissingTranslation">Sort lines (Z → A)</string>
+    <string name="editor_tx_dedupe" tools:ignore="MissingTranslation">Remove duplicate lines</string>
+    <string name="editor_tx_trim" tools:ignore="MissingTranslation">Trim trailing spaces</string>
+    <string name="editor_tx_number" tools:ignore="MissingTranslation">Number lines</string>
+    <string name="editor_tx_upper" tools:ignore="MissingTranslation">UPPERCASE</string>
+    <string name="editor_tx_lower" tools:ignore="MissingTranslation">lowercase</string>
+    <string name="editor_tx_title" tools:ignore="MissingTranslation">Title Case</string>
+    <string name="editor_tx_b64_enc" tools:ignore="MissingTranslation">Base64 Encode</string>
+    <string name="editor_tx_b64_dec" tools:ignore="MissingTranslation">Base64 Decode</string>
+    <string name="editor_tx_url_enc" tools:ignore="MissingTranslation">URL Encode</string>
+    <string name="editor_tx_url_dec" tools:ignore="MissingTranslation">URL Decode</string>
+    <string name="editor_tx_minify" tools:ignore="MissingTranslation">Minify JSON / XML</string>
+    <string name="editor_info_btn" tools:ignore="MissingTranslation">Settings</string>
+    <string name="editor_info_title" tools:ignore="MissingTranslation">Editor &amp; File Settings</string>
+    <string name="editor_font_size_lbl" tools:ignore="MissingTranslation">Font size</string>
+    <string name="editor_eol_lbl" tools:ignore="MissingTranslation">Line endings</string>
+    <string name="editor_encoding_lbl" tools:ignore="MissingTranslation">Encoding</string>
+    <string name="editor_lang_lbl" tools:ignore="MissingTranslation">Syntax</string>
+    <string name="editor_stats_lbl" tools:ignore="MissingTranslation">Lines · Words · Size</string>
+    <string name="editor_cursor_status" tools:ignore="MissingTranslation">%1$s · %2$s · Ln %3$d, Col %4$d</string>
 
     <!-- Settings -->
     <string name="settings_appearance" tools:ignore="MissingTranslation">Appearance</string>
